@@ -33,6 +33,8 @@ https://stream8.cinerama.uz/1227/index.m3u8
 https://stream8.cinerama.uz/1237/index.m3u8
 #EXTINF:-1 tvg-name="Мужское кино" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="muzhskoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png", Мужское кино (2)
 http://stream.mcquack.net/107/index.m3u8
+#EXTINF:-1 tvg-name="Мужское кино" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="muzhskoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png", Мужское кино (3)
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-name=".black" group-title="🍿 Современное Зарубежное Кино и Сериалы", .black
 http://stream.mcquack.net/263/index.m3u8
 #EXTINF:-1 tvg-name=".Red" group-title="🍿 Современное Зарубежное Кино и Сериалы", .Red
@@ -539,6 +541,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
 #EXTINF:-1 tvg-name="Солнце +7" group-title="👶 Мультфильмы и Детские" tvg-id="solnce-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
+#EXTINF:-1 tvg-name="Детский мир" group-title="👶 Мультфильмы и Детские", Детский мир
+https://s7.merlive.am/DetskiMir/index.m3u8
 #EXTINF:-1 tvg-name="Маша и Медведь" group-title="👶 Мультфильмы и Детские", Маша и Медведь
 https://lbgo.bozztv.com/07/ushba79/index.m3u8
 #EXTINF:-1 tvg-name="Мультфильмы" group-title="👶 Мультфильмы и Детские", Мультфильмы
@@ -549,6 +553,8 @@ http://stream.mcquack.net/420/index.m3u8
 https://stream8.cinerama.uz/1244/index.m3u8
 #EXTINF:-1 tvg-name="Мама" group-title="👶 Мультфильмы и Детские", Мама (2)
 http://stream.mcquack.net/79/index.m3u8
+#EXTINF:-1 tvg-name="Мама" group-title="👶 Мультфильмы и Детские", Мама (3)
+https://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1 tvg-name="Ducktv" group-title="👶 Мультфильмы и Детские", Ducktv
 https://stream8.cinerama.uz/1271/index.m3u8
 #EXTINF:-1 tvg-name="Ducktv" group-title="👶 Мультфильмы и Детские", Ducktv (2)
