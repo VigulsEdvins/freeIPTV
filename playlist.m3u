@@ -63,8 +63,6 @@ https://stream8.cinerama.uz/1037/index.m3u8
 https://stream8.cinerama.uz/1414/index.m3u8
 #EXTINF:-1 tvg-name="Арт" group-title="🍿 Современное Зарубежное Кино и Сериалы", Арт
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:-1 tvg-name="Fresh Fantastic" group-title="🍿 Современное Зарубежное Кино и Сериалы", Fresh Fantastic
-http://stream.mcquack.net/429/index.m3u8
 #EXTINF:-1 tvg-name="Киносерия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия
 https://stream8.cinerama.uz/1235/index.m3u8
 #EXTINF:-1 tvg-name="Киносерия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия (2)
@@ -72,40 +70,24 @@ http://176.118.197.101/Kinoseria/index.m3u8
 #EXTINF:-1 tvg-name="Телекафе" group-title="🍿 Современное Зарубежное Кино и Сериалы", Телекафе
 https://stream8.cinerama.uz/1035/index.m3u8
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="🍿 Современное Зарубежное Кино и Сериалы", Viju+ Serial
-http://stream.mcquack.net/311/index.m3u8
-#EXTINF:-1 tvg-name="Amedia 1" group-title="🍿 Современное Зарубежное Кино и Сериалы", Amedia 1
-http://stream.mcquack.net/117/index.m3u8
-#EXTINF:-1 tvg-name="Amedia Hit" group-title="🍿 Современное Зарубежное Кино и Сериалы", Amedia Hit
-http://stream.mcquack.net/162/index.m3u8
-#EXTINF:-1 tvg-name="Amedia Premium" group-title="🍿 Современное Зарубежное Кино и Сериалы", Amedia Premium
-http://stream.mcquack.net/151/index.m3u8
+https://stream8.cinerama.uz/1224/index.m3u8
 #EXTINF:-1 tvg-name="Star Cinema" group-title="🍿 Современное Зарубежное Кино и Сериалы", Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-#EXTINF:-1 tvg-name="Star Family" group-title="🍿 Современное Зарубежное Кино и Сериалы", Star Family
-https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="Киносезон" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 tvg-name="ТВ21" group-title="🍿 Современное Зарубежное Кино и Сериалы", ТВ21
-http://stream.mcquack.net/152/index.m3u8
-#EXTINF:-1 tvg-name="KinoLiving" group-title="🍿 Современное Зарубежное Кино и Сериалы", KinoLiving
-http://stream.mcquack.net/445/index.m3u8
 #EXTINF:-1 tvg-name="Viju History" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
 https://stream8.cinerama.uz/1046/index.m3u8
 #EXTINF:-1 tvg-name="Viju History" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (2)
-http://stream.mcquack.net/101/index.m3u8
-#EXTINF:-1 tvg-name="Viju History" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (3)
-http://178.124.179.122/HistoryHD/index.m3u8
-#EXTINF:-1 tvg-name="Viju History" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (4)
 http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 tvg-name="История" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="istoria" tvg-logo="https://ngrch.github.io/iptv/logos/istoriya.png", История
 https://stream8.cinerama.uz/1266/index.m3u8
 #EXTINF:-1 tvg-name="365 дней" group-title="🍿 Современное Зарубежное Кино и Сериалы", 365 дней
-http://stream.mcquack.net/70/index.m3u8
-#EXTINF:-1 tvg-name="365 дней" group-title="🍿 Современное Зарубежное Кино и Сериалы", 365 дней (2)
 https://stream8.cinerama.uz/1242/index.m3u8
+#EXTINF:-1 tvg-name="Тайна" group-title="🍿 Современное Зарубежное Кино и Сериалы", Тайна
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
+#EXTINF:-1 tvg-name="НСТ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="nst" tvg-logo="https://ngrch.github.io/iptv/logos/nst.png", НСТ
+http://176.118.197.101/HCT/index.m3u8
 #EXTINF:-1 tvg-name="Viju Explore" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-explore" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png", Viju Explore
-http://stream.mcquack.net/239/index.m3u8
-#EXTINF:-1 tvg-name="Viju Explore" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-explore" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png", Viju Explore (2)
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 #EXTINF:-1 tvg-name="Viju+ Planet" group-title="🍿 Современное Зарубежное Кино и Сериалы", Viju+ Planet
 http://stream.mcquack.net/240/index.m3u8
@@ -241,8 +223,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_4/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
 #EXTINF:-1 tvg-name="Приключения" group-title="🎉 Развлекательные", Приключения
 https://stream8.cinerama.uz/1420/index.m3u8
-#EXTINF:-1 tvg-name="Приключения" group-title="🎉 Развлекательные", Приключения (2)
-http://stream.mcquack.net/198/index.m3u8
 #EXTINF:-1 tvg-name="Viju Nature" group-title="🎉 Развлекательные" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 tvg-name="Viju Nature" group-title="🎉 Развлекательные" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature (2)
@@ -252,8 +232,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
 #EXTINF:-1 tvg-name="Суббота" group-title="🎉 Развлекательные" tvg-id="super" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png", Суббота
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
 #EXTINF:-1 tvg-name="Суббота" group-title="🎉 Развлекательные" tvg-id="super" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png", Суббота (2)
-http://stream.mcquack.net/269/index.m3u8
-#EXTINF:-1 tvg-name="Суббота" group-title="🎉 Развлекательные" tvg-id="super" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png", Суббота (3)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTINF:-1 tvg-name="ТНТ4" group-title="🎉 Развлекательные" tvg-id="tnt4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png", ТНТ4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
@@ -271,8 +249,6 @@ https://cdn-01.bonus-tv.ru/u/index.m3u8
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 #EXTINF:-1 tvg-name="Ю" group-title="🎉 Развлекательные" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю (4)
 https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
-#EXTINF:-1 tvg-name="НСТ" group-title="🎉 Развлекательные" tvg-id="nst" tvg-logo="https://ngrch.github.io/iptv/logos/nst.png", НСТ
-http://176.118.197.101/HCT/index.m3u8
 #EXTINF:-1 tvg-name="Москва Доверие" group-title="🎉 Развлекательные" tvg-id="doverie", Москва Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 #EXTINF:-1 tvg-name="Москва Доверие" group-title="🎉 Развлекательные" tvg-id="doverie", Москва Доверие (2)
@@ -315,18 +291,14 @@ http://176.118.197.101/Nostalgiya/index.m3u8
 https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-name="Твоё ТВ Юмор" group-title="🎉 Развлекательные", Твоё ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:-1 tvg-name="Перец" group-title="🎉 Развлекательные", Перец
-http://stream.mcquack.net/121/index.m3u8
 #EXTINF:-1 tvg-name="TLC" group-title="🎉 Развлекательные", TLC
-http://stream.mcquack.net/168/index.m3u8
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954&scheme=https
 #EXTINF:-1 tvg-name="Сарафан" group-title="🎉 Развлекательные", Сарафан
 https://stream8.cinerama.uz/1249/index.m3u8
-#EXTINF:-1 tvg-name="Сарафан" group-title="🎉 Развлекательные", Сарафан (2)
-http://stream.mcquack.net/81/index.m3u8
 #EXTINF:-1 tvg-name="Теледом" group-title="🎉 Развлекательные", Теледом
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1 tvg-name="Тео-ТВ" group-title="🎉 Развлекательные", Тео-ТВ
-https://stream.teotv.ru/live/site360/playlist.m3u8
+#EXTINF:-1 tvg-name="Тео ТВ" group-title="🎉 Развлекательные", Тео ТВ
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/playlist.m3u8
 #EXTINF:-1 tvg-name="7 TV" group-title="🎉 Развлекательные", 7 TV
 https://v4.proofix.ru/7tv-live/index.m3u8
 #EXTINF:-1 tvg-name="Толк" group-title="🎉 Развлекательные", Толк
@@ -334,27 +306,13 @@ https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_TOLK/variant.m3u
 #EXTINF:-1 tvg-name="Толк" group-title="🎉 Развлекательные", Толк (2)
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 tvg-name="RuTube" group-title="🎉 Развлекательные", RuTube
-https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=U_og5iHG6xVp0V3KXYMB0g&e=2070623479&scheme=https
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942&scheme=https
 #EXTINF:-1 tvg-name="Инсайт" group-title="🎉 Развлекательные", Инсайт
 https://stream8.cinerama.uz/1416/index.m3u8
-#EXTINF:-1 tvg-name="Инсайт" group-title="🎉 Развлекательные", Инсайт (2)
-http://stream.mcquack.net/361/index.m3u8
-#EXTINF:-1 tvg-name="Gagsnetwork" group-title="🎉 Развлекательные", Gagsnetwork
-http://stream.mcquack.net/458/index.m3u8
-#EXTINF:-1 tvg-name="PV+" group-title="🎉 Развлекательные", PV+
-http://stream.mcquack.net/397/index.m3u8
-#EXTINF:-1 tvg-name="Тайна" group-title="🎉 Развлекательные", Тайна
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
-#EXTINF:-1 tvg-name="RAZ 1" group-title="🎉 Развлекательные", RAZ 1
-http://stream.mcquack.net/463/index.m3u8
-#EXTINF:-1 tvg-name="RAZ 2" group-title="🎉 Развлекательные", RAZ 2
-http://stream.mcquack.net/464/index.m3u8
 #EXTINF:-1 tvg-name="RAZ 3" group-title="🎉 Развлекательные", RAZ 3
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="СТС Kids" group-title="🎉 Развлекательные", СТС Kids
 https://stream8.cinerama.uz/1437/index.m3u8
-#EXTINF:-1 tvg-name="СТС Kids" group-title="🎉 Развлекательные", СТС Kids (2)
-http://stream.mcquack.net/197/index.m3u8
 #EXTINF:-1 tvg-name="31 канал | Челябинск" group-title="🎉 Развлекательные", 31 канал | Челябинск
 http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
 #EXTINF:-1 tvg-name="ОТВ | Челябинск" group-title="🎉 Развлекательные", ОТВ | Челябинск
@@ -465,37 +423,33 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
 #EXTINF:-1 tvg-name="2x2" group-title="👶 Мультфильмы и Детские" tvg-id="2na2" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png", 2x2 (3)
 http://185.23.80.23:8080/2x2/index.m3u8
-#EXTINF:-1 tvg-name="Солнце" group-title="👶 Мультфильмы и Детские" tvg-id="solnce" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
-#EXTINF:-1 tvg-name="Солнце" group-title="👶 Мультфильмы и Детские" tvg-id="solnce" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце (2)
-https://tv.mediacdn.ru/live/solntse/playlist.m3u8
-#EXTINF:-1 tvg-name="Мульт" group-title="👶 Мультфильмы и Детские" tvg-id="mult" tvg-logo="https://ngrch.github.io/iptv/logos/mult.png", Мульт
-https://stream8.cinerama.uz/1246/index.m3u8
 #EXTINF:-1 tvg-name="2x2 +2" group-title="👶 Мультфильмы и Детские" tvg-id="2na2-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png", 2x2 +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
 #EXTINF:-1 tvg-name="2x2 +4" group-title="👶 Мультфильмы и Детские" tvg-id="2na2-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png", 2x2 +4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
 #EXTINF:-1 tvg-name="2x2 +7" group-title="👶 Мультфильмы и Детские" tvg-id="2na2-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png", 2x2 +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
+#EXTINF:-1 tvg-name="Солнце" group-title="👶 Мультфильмы и Детские" tvg-id="solnce" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
+#EXTINF:-1 tvg-name="Солнце" group-title="👶 Мультфильмы и Детские" tvg-id="solnce" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце (2)
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 tvg-name="Солнце +2" group-title="👶 Мультфильмы и Детские" tvg-id="solnce-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
 #EXTINF:-1 tvg-name="Солнце +4" group-title="👶 Мультфильмы и Детские" tvg-id="solnce-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце +4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
 #EXTINF:-1 tvg-name="Солнце +7" group-title="👶 Мультфильмы и Детские" tvg-id="solnce-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
+#EXTINF:-1 tvg-name="Мульт" group-title="👶 Мультфильмы и Детские" tvg-id="mult" tvg-logo="https://ngrch.github.io/iptv/logos/mult.png", Мульт
+https://stream8.cinerama.uz/1246/index.m3u8
 #EXTINF:-1 tvg-name="Детский мир" group-title="👶 Мультфильмы и Детские", Детский мир
 https://s7.merlive.am/DetskiMir/index.m3u8
 #EXTINF:-1 tvg-name="Маша и Медведь" group-title="👶 Мультфильмы и Детские", Маша и Медведь
-https://lbgo.bozztv.com/07/ushba79/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 tvg-name="Мультфильмы" group-title="👶 Мультфильмы и Детские", Мультфильмы
-https://lbgo.bozztv.com/07/ushba80/index.m3u8
-#EXTINF:-1 tvg-name="Fan" group-title="👶 Мультфильмы и Детские", Fan
-http://stream.mcquack.net/420/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
 #EXTINF:-1 tvg-name="Мама" group-title="👶 Мультфильмы и Детские", Мама
 https://stream8.cinerama.uz/1244/index.m3u8
 #EXTINF:-1 tvg-name="Мама" group-title="👶 Мультфильмы и Детские", Мама (2)
-http://stream.mcquack.net/79/index.m3u8
-#EXTINF:-1 tvg-name="Мама" group-title="👶 Мультфильмы и Детские", Мама (3)
 https://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1 tvg-name="Ducktv" group-title="👶 Мультфильмы и Детские", Ducktv
 https://stream8.cinerama.uz/1271/index.m3u8
@@ -505,18 +459,12 @@ https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 https://stream8.cinerama.uz/1502/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="👶 Мультфильмы и Детские", Nickelodeon
 https://stream8.cinerama.uz/1500/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon" group-title="👶 Мультфильмы и Детские", Nickelodeon (2)
-http://stream.mcquack.net/443/index.m3u8
-#EXTINF:-1 tvg-name="Nick Jr." group-title="👶 Мультфильмы и Детские", Nick Jr.
-http://stream.mcquack.net/220/index.m3u8
 #EXTINF:-1 tvg-name="Смайл" group-title="👶 Мультфильмы и Детские", Смайл
 https://stream8.cinerama.uz/1425/index.m3u8
 #EXTINF:-1 tvg-name="Смайл" group-title="👶 Мультфильмы и Детские", Смайл (2)
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="👶 Мультфильмы и Детские", Cartoon Network
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468&scheme=https
-#EXTINF:-1 tvg-name="Cartoon Classics" group-title="👶 Мультфильмы и Детские", Cartoon Classics
-http://5.188.159.128:8070/Cartoon_Network/index.m3u8
 #EXTINF:-1 tvg-name="Шаян" group-title="👶 Мультфильмы и Детские", Шаян
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 #EXTINF:-1 tvg-name="Шаян" group-title="👶 Мультфильмы и Детские", Шаян (2)
@@ -531,8 +479,6 @@ https://venera.movify.tv/Multimania_16_9/index.m3u8
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 #EXTINF:-1 tvg-name="Рыжий" group-title="👶 Мультфильмы и Детские", Рыжий
 https://stream8.cinerama.uz/1407/index.m3u8
-#EXTINF:-1 tvg-name="О!" group-title="👶 Мультфильмы и Детские", О!
-http://stream.mcquack.net/60/index.m3u8
 #EXTINF:-1 tvg-name="Союзмультфильмы" group-title="👶 Мультфильмы и Детские", Союзмультфильмы
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 tvg-name="Тооку" group-title="👶 Мультфильмы и Детские", Тооку
@@ -543,16 +489,10 @@ https://stream8.cinerama.uz/1033/index.m3u8
 https://stream8.cinerama.uz/1270/index.m3u8
 #EXTINF:-1 tvg-name="Tiji" group-title="👶 Мультфильмы и Детские", Tiji
 https://stream8.cinerama.uz/1441/index.m3u8
-#EXTINF:-1 tvg-name="Tiji" group-title="👶 Мультфильмы и Детские", Tiji (2)
-http://stream.mcquack.net/111/index.m3u8
 #EXTINF:-1 tvg-name="Gulli Girl" group-title="👶 Мультфильмы и Детские", Gulli Girl
 https://stream8.cinerama.uz/1445/index.m3u8
-#EXTINF:-1 tvg-name="Gulli Girl" group-title="👶 Мультфильмы и Детские", Gulli Girl (2)
-http://stream.mcquack.net/305/index.m3u8
 #EXTINF:-1 tvg-name="Капитан Фантастика" group-title="👶 Мультфильмы и Детские", Капитан Фантастика
 https://stream8.cinerama.uz/1406/index.m3u8
-#EXTINF:-1 tvg-name="Капитан Фантастика" group-title="👶 Мультфильмы и Детские", Капитан Фантастика (2)
-http://stream.mcquack.net/144/index.m3u8
 #EXTINF:-1 tvg-name="Плюс минус 16" group-title="👶 Мультфильмы и Детские", Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
 #EXTINF:-1 tvg-name="FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]" tvg-id="FILMBOXPlusOne.pl@UkraineBaltics" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="🇱🇻 Латвия",FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]
