@@ -89,8 +89,6 @@ https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hC
 http://176.118.197.101/HCT/index.m3u8
 #EXTINF:-1 tvg-name="Viju Explore" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-explore" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png", Viju Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1 tvg-name="Viju+ Planet" group-title="🍿 Современное Зарубежное Кино и Сериалы", Viju+ Planet
-http://stream.mcquack.net/240/index.m3u8
 #EXTINF:-1 tvg-name="100% Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 #EXTINF:-1 tvg-name="100% Любовь" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Любовь
