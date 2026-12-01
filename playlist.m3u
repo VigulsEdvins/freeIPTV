@@ -89,18 +89,24 @@ https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hC
 http://176.118.197.101/HCT/index.m3u8
 #EXTINF:-1 tvg-name="Viju Explore" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-explore" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png", Viju Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1 tvg-name="100% Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Детское
-https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 #EXTINF:-1 tvg-name="100% Любовь" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Любовь
-https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
 #EXTINF:-1 tvg-name="100% Мужское" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Мужское
-https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv02/playlist_1.m3u8
 #EXTINF:-1 tvg-name="100% Праздник" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Праздник
-https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv04/playlist_1.m3u8
+#EXTINF:-1 tvg-name="100% Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Детское
+https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
 #EXTINF:-1 tvg-name="100% Факты" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Факты
-https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Disney XD" group-title="🍿 Современное Зарубежное Кино и Сериалы", Disney XD
-https://kinowalk.hopto.org/disneyxd_live
+https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
+#EXTINF:-1 tvg-name="100% Горького" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Горького
+https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
+#EXTINF:-1 tvg-name="100% К одному" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% К одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
+#EXTINF:-1 tvg-name="100% Ток-шоу" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Ток-шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
+#EXTINF:-1 tvg-name="Disney" group-title="🍿 Современное Зарубежное Кино и Сериалы", Disney
+https://kinowalk.hopto.org/kanaldisneyonline_live
 #EXTINF:-1 tvg-name="JTX" group-title="🍿 Современное Зарубежное Кино и Сериалы", JTX
 https://kinowalk.hopto.org/jtxonline_live
 #EXTINF:-1 tvg-name="FoxKids" group-title="🍿 Современное Зарубежное Кино и Сериалы", FoxKids
@@ -139,8 +145,6 @@ https://kinowalk.hopto.org/selecaotv1_live
 https://kinowalk.hopto.org/serialtv_live
 #EXTINF:-1 tvg-name="Serial4u" group-title="🍿 Современное Зарубежное Кино и Сериалы", Serial4u
 https://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1 tvg-name="Киноужас" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киноужас
-https://kinowalk.hopto.org/kinouzhas_live
 #EXTINF:-1 tvg-name="Alex.Films" group-title="🍿 Современное Зарубежное Кино и Сериалы", Alex.Films
 https://kinowalk.hopto.org/alex.films_live
 #EXTINF:-1 tvg-name="Baragozz" group-title="🍿 Современное Зарубежное Кино и Сериалы", Baragozz
@@ -171,8 +175,28 @@ https://kinowalk.hopto.org/maximum_live
 https://kinowalk.hopto.org/skladfilm_live
 #EXTINF:-1 tvg-name="RE_BOOT" group-title="🍿 Современное Зарубежное Кино и Сериалы", RE_BOOT
 https://kinowalk.hopto.org/re_boot_live
-#EXTINF:-1 tvg-name="film4khdLIVE" group-title="🍿 Современное Зарубежное Кино и Сериалы", film4khdLIVE
-https://kinowalk.hopto.org/film4khdclub_live
+#EXTINF:-1 tvg-name="Фильмы и сериалы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Фильмы и сериалы
+https://kinowalk.hopto.org/id582512126_live
+#EXTINF:-1 tvg-name="Romeo" group-title="🍿 Современное Зарубежное Кино и Сериалы", Romeo
+https://kinowalk.hopto.org/romeovideo_live
+#EXTINF:-1 tvg-name="Егор Егорыч" group-title="🍿 Современное Зарубежное Кино и Сериалы", Егор Егорыч
+https://kinowalk.hopto.org/yegor_yegorych_live
+#EXTINF:-1 tvg-name="BOH" group-title="🍿 Современное Зарубежное Кино и Сериалы", BOH
+https://kinowalk.hopto.org/boh_music_live
+#EXTINF:-1 tvg-name="LifeZ" group-title="🍿 Современное Зарубежное Кино и Сериалы", LifeZ
+https://kinowalk.hopto.org/zhekos_live
+#EXTINF:-1 tvg-name="МилаШ" group-title="🍿 Современное Зарубежное Кино и Сериалы", МилаШ
+https://kinowalk.hopto.org/milah_live
+#EXTINF:-1 tvg-name="NeoVision" group-title="🍿 Современное Зарубежное Кино и Сериалы", NeoVision
+https://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:-1 tvg-name="Tyty" group-title="🍿 Современное Зарубежное Кино и Сериалы", Tyty
+https://kinowalk.hopto.org/tytytv_live
+#EXTINF:-1 tvg-name="FilmsSerialsEveryDay" group-title="🍿 Современное Зарубежное Кино и Сериалы", FilmsSerialsEveryDay
+https://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:-1 tvg-name="Паранормальный архив" group-title="🍿 Современное Зарубежное Кино и Сериалы", Паранормальный архив
+https://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1 tvg-name="Все в одном" group-title="🍿 Современное Зарубежное Кино и Сериалы", Все в одном
+https://kinowalk.hopto.org/vb-all-in-one_live
 #EXTINF:-1 tvg-name="Детское кино" group-title="🍿 Современное Зарубежное Кино и Сериалы", Детское кино
 https://kino-1.catcast.tv/content/40427/index.m3u8
 #EXTINF:-1 tvg-name="КиноАзия" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноАзия
@@ -333,28 +357,12 @@ https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 #EXTINF:-1 tvg-name="Матч!" group-title="⚽ Спорт" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png", Матч! (2)
 http://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
-#EXTINF:-1 tvg-name="Матч! Арена" group-title="⚽ Спорт", Матч! Арена
-http://31.210.208.171:8080/match_arena/index.m3u8?token=+W2MSER
-#EXTINF:-1 tvg-name="Матч! Страна" group-title="⚽ Спорт", Матч! Страна
-http://stream.mcquack.net/143/index.m3u8
 #EXTINF:-1 tvg-name="Матч! Планета" group-title="⚽ Спорт", Матч! Планета
 https://stream8.cinerama.uz/1243/index.m3u8
-#EXTINF:-1 tvg-name="Матч! Футбол 2" group-title="⚽ Спорт", Матч! Футбол 2
-http://stream.mcquack.net/142/index.m3u8
 #EXTINF:-1 tvg-name="Матч! Футбол 3" group-title="⚽ Спорт", Матч! Футбол 3
 http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 tvg-name="Матч! Футбол 3" group-title="⚽ Спорт", Матч! Футбол 3 (2)
 http://176.100.46.245:90/matchfootball3/index.m3u8
-#EXTINF:-1 tvg-name="Матч! Боец" group-title="⚽ Спорт", Матч! Боец
-http://stream.mcquack.net/112/index.m3u8
-#EXTINF:-1 tvg-name="Матч! Игра" group-title="⚽ Спорт", Матч! Игра
-http://stream.mcquack.net/188/index.m3u8
-#EXTINF:-1 tvg-name="Матч! Премьер" group-title="⚽ Спорт", Матч! Премьер
-http://stream.mcquack.net/193/index.m3u8
-#EXTINF:-1 tvg-name="Удар Udar" group-title="⚽ Спорт", Удар Udar
-http://5.188.159.128:8070/udar/index.m3u8
-#EXTINF:-1 tvg-name="Удар Udar" group-title="⚽ Спорт", Удар Udar (2)
-http://stream.mcquack.net/279/index.m3u8
 #EXTINF:-1 tvg-name="Волейбол" group-title="⚽ Спорт", Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462&scheme=https
 #EXTINF:-1 tvg-name="Волейбол" group-title="⚽ Спорт", Волейбол (2)
@@ -365,32 +373,18 @@ http://178.134.1.158:8081/eurosport/index.m3u8
 https://stream8.cinerama.uz/1452/index.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 1" group-title="⚽ Спорт", Setanta Sports 1
 https://stream8.cinerama.uz/1263/index.m3u8
-#EXTINF:-1 tvg-name="Setanta Sports 1" group-title="⚽ Спорт", Setanta Sports 1 (2)
-http://stream.mcquack.net/234/index.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 2" group-title="⚽ Спорт", Setanta Sports 2
 https://stream8.cinerama.uz/1264/index.m3u8
-#EXTINF:-1 tvg-name="Setanta Sports 2" group-title="⚽ Спорт", Setanta Sports 2 (2)
-http://stream.mcquack.net/235/index.m3u8
-#EXTINF:-1 tvg-name="Sport 1 Baltic" group-title="⚽ Спорт", Sport 1 Baltic
-http://stream.mcquack.net/461/index.m3u8
 #EXTINF:-1 tvg-name="Спорт" group-title="⚽ Спорт", Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-name="Viju+ Sport" group-title="⚽ Спорт", Viju+ Sport
 https://stream8.cinerama.uz/1229/index.m3u8
-#EXTINF:-1 tvg-name="Viju+ Sport" group-title="⚽ Спорт", Viju+ Sport (2)
-http://stream.mcquack.net/333/index.m3u8
 #EXTINF:-1 tvg-name="MMA" group-title="⚽ Спорт", MMA
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-name="MMA" group-title="⚽ Спорт", MMA (2)
 https://stream8.cinerama.uz/1226/index.m3u8
 #EXTINF:-1 tvg-name="КХЛ KHL" group-title="⚽ Спорт", КХЛ KHL
 https://stream8.cinerama.uz/1422/index.m3u8
-#EXTINF:-1 tvg-name="КХЛ KHL" group-title="⚽ Спорт", КХЛ KHL (2)
-http://176.118.197.101/KHL/index.m3u8
-#EXTINF:-1 tvg-name="КХЛ KHL Prime" group-title="⚽ Спорт", КХЛ KHL Prime
-http://stream.mcquack.net/178/index.m3u8
-#EXTINF:-1 tvg-name="КХЛ KHL Prime" group-title="⚽ Спорт", КХЛ KHL Prime (2)
-https://fs.uplink.kz/khl_prime/index.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-name="Мото Драйв" group-title="⚽ Спорт", Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-name="Trace Sport Stars" group-title="⚽ Спорт", Trace Sport Stars
@@ -399,12 +393,6 @@ https://stream8.cinerama.uz/1274/index.m3u8
 https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
 #EXTINF:-1 tvg-name="Astrakhan.RU Sport | Астрахань" group-title="⚽ Спорт", Astrakhan.RU Sport | Астрахань
 https://streaming.astrakhan.ru/astrakhanrusporthd/index.m3u8
-#EXTINF:-1 tvg-name="QazSport | Казахстан" group-title="⚽ Спорт", QazSport | Казахстан
-http://stream.mcquack.net/72/index.m3u8
-#EXTINF:-1 tvg-name="QazSport| Казахстан" group-title="⚽ Спорт", QazSport (2) | Казахстан
-https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv
-#EXTINF:-1 tvg-name="QazSport| Казахстан" group-title="⚽ Спорт", QazSport (3) | Казахстан
-https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-name="Карусель" group-title="👶 Мультфильмы и Детские" tvg-id="karusel" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png", Карусель
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
 #EXTINF:-1 tvg-name="Карусель" group-title="👶 Мультфильмы и Детские" tvg-id="karusel" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png", Карусель (2)
