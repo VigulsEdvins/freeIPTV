@@ -357,8 +357,22 @@ https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=20
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog
 #EXTINF:-1 tvg-name="Ю" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ
+#EXTINF:-1 tvg-name="Анимач" group-title="🍿 Современное Зарубежное Кино и Сериалы", Анимач
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852
+#EXTINF:-1 tvg-name="Рик и Морти" group-title="🍿 Современное Зарубежное Кино и Сериалы", Рик и Морти
+https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=kmXLJjh3VgpaL_M8man53A&e=2097192871
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="🍿 Современное Зарубежное Кино и Сериалы", Cartoon Network
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468
+#EXTINF:-1 tvg-name="Мультимейшин" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультимейшин
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=fF8kTTy4tz4TAYspwEunTA&e=2097192872
+#EXTINF:-1 tvg-name="Мультач" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультач
+https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=1BFfixHvZoUuC4ebgWjtzA&e=2097192872
+#EXTINF:-1 tvg-name="Мультаташечки" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультаташечки
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=Koa_0sl2VHILt72vXCvkbA&e=2097192873
+#EXTINF:-1 tvg-name="Солнце" group-title="🍿 Современное Зарубежное Кино и Сериалы", Солнце
+https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=-Z5yYix-SPEg_gw-Szt6-Q&e=2097192874
+#EXTINF:-1 tvg-name="Ключайка" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ключайка
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=WWdk4KZ8pSY3wiQ3X4qrhA&e=2097192874
 #EXTINF:-1 tvg-name="Киножелезо" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=7y3_hJj-ctMQlqutKwZgDA&e=2097192833
 #EXTINF:-1 tvg-name="Кинолаффка" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кинолаффка
@@ -423,6 +437,8 @@ https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=_7
 https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=_wi82-7sVmkPdTgg1dTPfw&e=2097192842
 #EXTINF:-1 tvg-name="Nano Нано" group-title="🍿 Современное Зарубежное Кино и Сериалы", Nano Нано
 https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912
+#EXTINF:-1 tvg-name="Радость моя" group-title="🍿 Современное Зарубежное Кино и Сериалы", Радость моя
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=EghdTSCn4GrKfbkuc2r8Pg&e=2097192873
 #EXTINF:-1 tvg-name="Вместе РФ" group-title="🍿 Современное Зарубежное Кино и Сериалы", Вместе РФ
 https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=r8YslAvtusCqqUr9A7abNA&e=2093347118
 #EXTINF:-1 tvg-name="Тайна" group-title="🍿 Современное Зарубежное Кино и Сериалы", Тайна
@@ -768,7 +784,7 @@ http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
 #EXTINF:-1 tvg-name="TV Jurmala (1080p)" tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="🇱🇻 Латвия",TV Jurmala (1080p)
 https://air.star.lv/TV_Jurmala_multistream/index.m3u8
-#EXTINF:-1 tvg-name="TVNET (Latvia) (360p)" tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="🇱🇻 Латвия",TVNET (Latvia) (360p)
+#EXTINF:-1 tvg-name="TVNET (360p)" tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="🇱🇻 Латвия",TVNET (360p)
 https://player.tvnet.lv/stream/amlst:61659/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino Action" tvg-id="ViasatKinoAction.ua@SD" tvg-logo="https://i.imgur.com/HwsNIDK.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="🇱🇻 Латвия",Viasat Kino Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
