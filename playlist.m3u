@@ -1,6 +1,8 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz,http://epg.it999.ru/edem.xml.gz,https://iptv-org.github.io/epg/guides/lv/tet.lv.epg.xml"
+#EXTINF:-1 tvg-name="Москва Доверие" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="doverie", Москва Доверие
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 #EXTINF:-1 tvg-name="Viju TV1000" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png", Viju TV1000
-http://217.11.177.56/streams/media/tv1000_720x576/index.m3u8
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 tvg-name="Viju TV1000 Action" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="tv1000-action" tvg-logo="https://ngrch.github.io/iptv/logos/viju_action.png", Viju TV1000 Action
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1 tvg-name="Viju Nature" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature
@@ -647,8 +649,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTINF:-1 tvg-name="Ю +7" group-title="🎉 Развлекательные" tvg-id="yu-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
-#EXTINF:-1 tvg-name="Москва Доверие" group-title="🎉 Развлекательные" tvg-id="doverie", Москва Доверие
-https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 #EXTINF:-1 tvg-name="Продвижение" group-title="🎉 Развлекательные", Продвижение
 https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
 #EXTINF:-1 tvg-name="Твоё ТВ" group-title="🎉 Развлекательные", Твоё ТВ
