@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz,http://epg.it999.ru/edem.xml.gz,https://iptv-org.github.io/epg/guides/lv/tet.lv.epg.xml"
-#EXTINF:-1 tvg-name="Москва Доверие" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="doverie", Москва Доверие
+#EXTINF:-1 tvg-name="Москва Доверие" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="doverie" tvg-logo="https://ngrch.github.io/iptv/logos/moskva-doverie.png", Москва Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 #EXTINF:-1 tvg-name="Viju TV1000" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png", Viju TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
@@ -15,317 +15,317 @@ http://185.121.1.163:8083/Kinopremyera/index.m3u8
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-name="OVAA" group-title="🍿 Современное Зарубежное Кино и Сериалы", OVAA
 http://tv.tuva.ru/ovaa/index.m3u8
-#EXTINF:-1 tvg-name="Киносемья" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киносемья
+#EXTINF:-1 tvg-name="Киносемья" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinosemya.png", Киносемья
 http://185.121.1.163:8083/Kinosemya/index.m3u8
-#EXTINF:-1 tvg-name="Киноман" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киноман
+#EXTINF:-1 tvg-name="Киноман" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinoman.png", Киноман
 http://185.121.1.163:8083/Kinoman/index.m3u8
-#EXTINF:-1 tvg-name="КиноМеню" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноМеню
+#EXTINF:-1 tvg-name="КиноМеню" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinomenyu.png", КиноМеню
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
-#EXTINF:-1 tvg-name="Киносезон" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киносезон
+#EXTINF:-1 tvg-name="Киносезон" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png", Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 tvg-name="Арт" group-title="🍿 Современное Зарубежное Кино и Сериалы", Арт
+#EXTINF:-1 tvg-name="Арт" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/art.png", Арт
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:-1 tvg-name="Star Cinema" group-title="🍿 Современное Зарубежное Кино и Сериалы", Star Cinema
+#EXTINF:-1 tvg-name="Star Cinema" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/star-cinema.png", Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-#EXTINF:-1 tvg-name="TV Pro" group-title="🍿 Современное Зарубежное Кино и Сериалы", TV Pro
+#EXTINF:-1 tvg-name="TV Pro" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/tv-pro.png", TV Pro
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:-1 tvg-name="100% Любовь" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Любовь
+#EXTINF:-1 tvg-name="100% Любовь" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-lyubov.png", 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% Мужское" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Мужское
+#EXTINF:-1 tvg-name="100% Мужское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-muzhskoe.png", 100% Мужское
 https://stream.smotrim.ru/hls3/fasttv02/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% Праздник" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Праздник
+#EXTINF:-1 tvg-name="100% Праздник" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-prazdnik.png", 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Детское
+#EXTINF:-1 tvg-name="100% Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-detskoe.png", 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% Факты" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Факты
+#EXTINF:-1 tvg-name="100% Факты" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-fakty.png", 100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% Горького" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Горького
+#EXTINF:-1 tvg-name="100% Горького" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-gorkogo.png", 100% Горького
 https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% К одному" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% К одному
+#EXTINF:-1 tvg-name="100% К одному" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-k-odnomu.png", 100% К одному
 https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
-#EXTINF:-1 tvg-name="100% Ток-шоу" group-title="🍿 Современное Зарубежное Кино и Сериалы", 100% Ток-шоу
+#EXTINF:-1 tvg-name="100% Ток-шоу" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-tok-shou.png", 100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
-#EXTINF:-1 tvg-name="Disney" group-title="🍿 Современное Зарубежное Кино и Сериалы", Disney
+#EXTINF:-1 tvg-name="Disney" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-disney.png", Disney
 https://kinowalk.hopto.org/kanaldisneyonline_live
-#EXTINF:-1 tvg-name="JTX" group-title="🍿 Современное Зарубежное Кино и Сериалы", JTX
+#EXTINF:-1 tvg-name="JTX" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-jtx.png", JTX
 https://kinowalk.hopto.org/jtxonline_live
-#EXTINF:-1 tvg-name="FoxKids" group-title="🍿 Современное Зарубежное Кино и Сериалы", FoxKids
+#EXTINF:-1 tvg-name="FoxKids" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-foxkids.png", FoxKids
 https://kinowalk.hopto.org/foxkids_remastered_live
-#EXTINF:-1 tvg-name="grislytoe" group-title="🍿 Современное Зарубежное Кино и Сериалы", grislytoe
+#EXTINF:-1 tvg-name="grislytoe" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-grislytoe.png", grislytoe
 https://kinowalk.hopto.org/grislytoe_live
-#EXTINF:-1 tvg-name="ВсеТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", ВсеТВ
+#EXTINF:-1 tvg-name="ВсеТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-vsetv.png", ВсеТВ
 https://kinowalk.hopto.org/maldrvsetv_live
-#EXTINF:-1 tvg-name="Kinowalk" group-title="🍿 Современное Зарубежное Кино и Сериалы", Kinowalk
+#EXTINF:-1 tvg-name="Kinowalk" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk.png", Kinowalk
 https://kinowalk.hopto.org/kinowalk_live
-#EXTINF:-1 tvg-name="Legion" group-title="🍿 Современное Зарубежное Кино и Сериалы", Legion
+#EXTINF:-1 tvg-name="Legion" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-legion.png", Legion
 https://kinowalk.hopto.org/legion-tv_live
-#EXTINF:-1 tvg-name="Video_Prokat" group-title="🍿 Современное Зарубежное Кино и Сериалы", Video_Prokat
+#EXTINF:-1 tvg-name="Video_Prokat" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-video-prokat.png", Video_Prokat
 https://kinowalk.hopto.org/video_prokat_live
-#EXTINF:-1 tvg-name="MovieToper" group-title="🍿 Современное Зарубежное Кино и Сериалы", MovieToper
+#EXTINF:-1 tvg-name="MovieToper" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-movietoper.png", MovieToper
 https://kinowalk.hopto.org/movietoper_live
-#EXTINF:-1 tvg-name="TimeToHorror" group-title="🍿 Современное Зарубежное Кино и Сериалы", TimeToHorror
+#EXTINF:-1 tvg-name="TimeToHorror" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-timetohorror.png", TimeToHorror
 https://kinowalk.hopto.org/timetohorror_live
-#EXTINF:-1 tvg-name="TimeToMovie" group-title="🍿 Современное Зарубежное Кино и Сериалы", TimeToMovie
+#EXTINF:-1 tvg-name="TimeToMovie" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-timetomovie.png", TimeToMovie
 https://kinowalk.hopto.org/timetomovie_live
-#EXTINF:-1 tvg-name="Blockbusters Time" group-title="🍿 Современное Зарубежное Кино и Сериалы", Blockbusters Time
+#EXTINF:-1 tvg-name="Blockbusters Time" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-blockbusters-time.png", Blockbusters Time
 https://kinowalk.hopto.org/blockbusterstime_live
-#EXTINF:-1 tvg-name="Kinolampa" group-title="🍿 Современное Зарубежное Кино и Сериалы", Kinolampa
+#EXTINF:-1 tvg-name="Kinolampa" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-kinolampa.png", Kinolampa
 https://kinowalk.hopto.org/kinolampa_live
-#EXTINF:-1 tvg-name="VideoArsenal" group-title="🍿 Современное Зарубежное Кино и Сериалы", VideoArsenal
+#EXTINF:-1 tvg-name="VideoArsenal" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-videoarsenal.png", VideoArsenal
 https://kinowalk.hopto.org/videoarsenal_live
-#EXTINF:-1 tvg-name="Kino Jam" group-title="🍿 Современное Зарубежное Кино и Сериалы", Kino Jam
+#EXTINF:-1 tvg-name="Kino Jam" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-kino-jam.png", Kino Jam
 https://kinowalk.hopto.org/kinojam_live
-#EXTINF:-1 tvg-name="Scripach" group-title="🍿 Современное Зарубежное Кино и Сериалы", Scripach
+#EXTINF:-1 tvg-name="Scripach" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-scripach.png", Scripach
 https://kinowalk.hopto.org/scripachtv_live
-#EXTINF:-1 tvg-name="SeleCaoTV" group-title="🍿 Современное Зарубежное Кино и Сериалы", SeleCaoTV
+#EXTINF:-1 tvg-name="SeleCaoTV" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-selecaotv.png", SeleCaoTV
 https://kinowalk.hopto.org/selecaotv_live
-#EXTINF:-1 tvg-name="SeleCaoTV1" group-title="🍿 Современное Зарубежное Кино и Сериалы", SeleCaoTV1
+#EXTINF:-1 tvg-name="SeleCaoTV1" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-selecaotv1.png", SeleCaoTV1
 https://kinowalk.hopto.org/selecaotv1_live
-#EXTINF:-1 tvg-name="SerialTV" group-title="🍿 Современное Зарубежное Кино и Сериалы", SerialTV
+#EXTINF:-1 tvg-name="SerialTV" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-serialtv.png", SerialTV
 https://kinowalk.hopto.org/serialtv_live
-#EXTINF:-1 tvg-name="Serial4u" group-title="🍿 Современное Зарубежное Кино и Сериалы", Serial4u
+#EXTINF:-1 tvg-name="Serial4u" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-serial4u.png", Serial4u
 https://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1 tvg-name="Alex.Films" group-title="🍿 Современное Зарубежное Кино и Сериалы", Alex.Films
+#EXTINF:-1 tvg-name="Alex.Films" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-alex-films.png", Alex.Films
 https://kinowalk.hopto.org/alex.films_live
-#EXTINF:-1 tvg-name="Baragozz" group-title="🍿 Современное Зарубежное Кино и Сериалы", Baragozz
+#EXTINF:-1 tvg-name="Baragozz" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-baragozz.png", Baragozz
 https://kinowalk.hopto.org/baragozz_tv_live
-#EXTINF:-0 group-title="🍿 Современное Зарубежное Кино и Сериалы", LampoTV
+#EXTINF:-0 group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-lampotv.png", LampoTV
 https://kinowalk.hopto.org/lampotv_live
-#EXTINF:-1 tvg-name="Video Channel" group-title="🍿 Современное Зарубежное Кино и Сериалы", Video Channel
+#EXTINF:-1 tvg-name="Video Channel" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-video-channel.png", Video Channel
 https://kinowalk.hopto.org/video_channel_live
-#EXTINF:-1 tvg-name="Комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы", Комедии
+#EXTINF:-1 tvg-name="Комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-komedii.png", Комедии
 https://kinowalk.hopto.org/cmexye4ku_live
-#EXTINF:-1 tvg-name="Эквилибриум" group-title="🍿 Современное Зарубежное Кино и Сериалы", Эквилибриум
+#EXTINF:-1 tvg-name="Эквилибриум" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-ekvilibrium.png", Эквилибриум
 https://kinowalk.hopto.org/equilibrium_live
-#EXTINF:-1 tvg-name="TopMoment" group-title="🍿 Современное Зарубежное Кино и Сериалы", TopMoment
+#EXTINF:-1 tvg-name="TopMoment" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-topmoment.png", TopMoment
 https://kinowalk.hopto.org/topmoment_live
-#EXTINF:-1 tvg-name="TopMoment Live" group-title="🍿 Современное Зарубежное Кино и Сериалы", TopMoment Live
+#EXTINF:-1 tvg-name="TopMoment Live" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-topmoment-live.png", TopMoment Live
 https://kinowalk.hopto.org/topmomentlive_live
-#EXTINF:-1 tvg-name="Cinema Time" group-title="🍿 Современное Зарубежное Кино и Сериалы", Cinema Time
+#EXTINF:-1 tvg-name="Cinema Time" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-cinema-time.png", Cinema Time
 https://kinowalk.hopto.org/cinematime_live
-#EXTINF:-1 tvg-name="Kinofon" group-title="🍿 Современное Зарубежное Кино и Сериалы", Kinofon
+#EXTINF:-1 tvg-name="Kinofon" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-kinofon.png", Kinofon
 https://kinowalk.hopto.org/kinofon_live
-#EXTINF:-1 tvg-name="KinoMix 1" group-title="🍿 Современное Зарубежное Кино и Сериалы", KinoMix 1
+#EXTINF:-1 tvg-name="KinoMix 1" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-kinomix-1.png", KinoMix 1
 https://kinowalk.hopto.org/yurich_kinomix_live
-#EXTINF:-1 tvg-name="KinoMix 2" group-title="🍿 Современное Зарубежное Кино и Сериалы", KinoMix 2
+#EXTINF:-1 tvg-name="KinoMix 2" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-kinomix-2.png", KinoMix 2
 https://kinowalk.hopto.org/dak3767_live
-#EXTINF:-1 tvg-name="MAX" group-title="🍿 Современное Зарубежное Кино и Сериалы", MAX
+#EXTINF:-1 tvg-name="MAX" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-max.png", MAX
 https://kinowalk.hopto.org/maximum_live
-#EXTINF:-1 tvg-name="Кладовая Фильмов" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кладовая Фильмов
+#EXTINF:-1 tvg-name="Кладовая Фильмов" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-kladovaya-filmov.png", Кладовая Фильмов
 https://kinowalk.hopto.org/skladfilm_live
-#EXTINF:-1 tvg-name="RE_BOOT" group-title="🍿 Современное Зарубежное Кино и Сериалы", RE_BOOT
+#EXTINF:-1 tvg-name="RE_BOOT" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-re-boot.png", RE_BOOT
 https://kinowalk.hopto.org/re_boot_live
-#EXTINF:-1 tvg-name="Фильмы и сериалы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Фильмы и сериалы
+#EXTINF:-1 tvg-name="Фильмы и сериалы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-filmy-i-serialy.png", Фильмы и сериалы
 https://kinowalk.hopto.org/id582512126_live
-#EXTINF:-1 tvg-name="Romeo" group-title="🍿 Современное Зарубежное Кино и Сериалы", Romeo
+#EXTINF:-1 tvg-name="Romeo" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-romeo.png", Romeo
 https://kinowalk.hopto.org/romeovideo_live
-#EXTINF:-1 tvg-name="Егор Егорыч" group-title="🍿 Современное Зарубежное Кино и Сериалы", Егор Егорыч
+#EXTINF:-1 tvg-name="Егор Егорыч" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-egor-egorych.png", Егор Егорыч
 https://kinowalk.hopto.org/yegor_yegorych_live
-#EXTINF:-1 tvg-name="BOH" group-title="🍿 Современное Зарубежное Кино и Сериалы", BOH
+#EXTINF:-1 tvg-name="BOH" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-boh.png", BOH
 https://kinowalk.hopto.org/boh_music_live
-#EXTINF:-1 tvg-name="LifeZ" group-title="🍿 Современное Зарубежное Кино и Сериалы", LifeZ
+#EXTINF:-1 tvg-name="LifeZ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-lifez.png", LifeZ
 https://kinowalk.hopto.org/zhekos_live
-#EXTINF:-1 tvg-name="МилаШ" group-title="🍿 Современное Зарубежное Кино и Сериалы", МилаШ
+#EXTINF:-1 tvg-name="МилаШ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-milash.png", МилаШ
 https://kinowalk.hopto.org/milah_live
-#EXTINF:-1 tvg-name="NeoVision" group-title="🍿 Современное Зарубежное Кино и Сериалы", NeoVision
+#EXTINF:-1 tvg-name="NeoVision" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-neovision.png", NeoVision
 https://kinowalk.hopto.org/neovisiontv_live
-#EXTINF:-1 tvg-name="Tyty" group-title="🍿 Современное Зарубежное Кино и Сериалы", Tyty
+#EXTINF:-1 tvg-name="Tyty" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-tyty.png", Tyty
 https://kinowalk.hopto.org/tytytv_live
-#EXTINF:-1 tvg-name="FilmsSerialsEveryDay" group-title="🍿 Современное Зарубежное Кино и Сериалы", FilmsSerialsEveryDay
+#EXTINF:-1 tvg-name="FilmsSerialsEveryDay" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-filmsserialseveryday.png", FilmsSerialsEveryDay
 https://kinowalk.hopto.org/filmsserialseveryday_live
-#EXTINF:-1 tvg-name="Паранормальный архив" group-title="🍿 Современное Зарубежное Кино и Сериалы", Паранормальный архив
+#EXTINF:-1 tvg-name="Паранормальный архив" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-paranormalnyy-arkhiv.png", Паранормальный архив
 https://kinowalk.hopto.org/paranormal404_live
-#EXTINF:-1 tvg-name="Все в одном" group-title="🍿 Современное Зарубежное Кино и Сериалы", Все в одном
+#EXTINF:-1 tvg-name="Все в одном" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-vse-v-odnom.png", Все в одном
 https://kinowalk.hopto.org/vb-all-in-one_live
-#EXTINF:-1 tvg-name="Детское кино" group-title="🍿 Современное Зарубежное Кино и Сериалы", Детское кино
+#EXTINF:-1 tvg-name="Детское кино" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-detskoe-kino.png", Детское кино
 https://kino-1.catcast.tv/content/40427/index.m3u8
-#EXTINF:-1 tvg-name="КиноАзия" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноАзия
+#EXTINF:-1 tvg-name="КиноАзия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinoaziya.png", КиноАзия
 https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:-1 tvg-name="КиноМистика" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноМистика
+#EXTINF:-1 tvg-name="КиноМистика" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinomistika.png", КиноМистика
 https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 tvg-name="КиноЭкшен" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноЭкшен
+#EXTINF:-1 tvg-name="КиноЭкшен" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinoekshen.png", КиноЭкшен
 https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:-1 tvg-name="КиноАрт" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноАрт
+#EXTINF:-1 tvg-name="КиноАрт" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinoart.png", КиноАрт
 https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:-1 tvg-name="КиноДетектив" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноДетектив
+#EXTINF:-1 tvg-name="КиноДетектив" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinodetektiv.png", КиноДетектив
 https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-name="КиноДок" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноДок
+#EXTINF:-1 tvg-name="КиноДок" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinodok.png", КиноДок
 https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:-1 tvg-name="КиноДрама" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноДрама
+#EXTINF:-1 tvg-name="КиноДрама" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinodrama.png", КиноДрама
 https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:-1 tvg-name="КиноКомедия" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноКомедия
+#EXTINF:-1 tvg-name="КиноКомедия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinokomediya.png", КиноКомедия
 https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:-1 tvg-name="КиноФантастика" group-title="🍿 Современное Зарубежное Кино и Сериалы", КиноФантастика
+#EXTINF:-1 tvg-name="КиноФантастика" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-kinofantastika.png", КиноФантастика
 https://cityeden.catcast.tv/content/45268/index.m3u8
-#EXTINF:-1 tvg-name="Аморал" group-title="🍿 Современное Зарубежное Кино и Сериалы", Аморал
+#EXTINF:-1 tvg-name="Аморал" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-amoral.png", Аморал
 https://live.antenna-tv.com/amoral/index.m3u8
-#EXTINF:-1 tvg-name="Аниме" group-title="🍿 Современное Зарубежное Кино и Сериалы", Аниме
+#EXTINF:-1 tvg-name="Аниме" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-anime.png", Аниме
 https://live.antenna-tv.com/anime/index.m3u8
-#EXTINF:-1 tvg-name="Боевые искусства" group-title="🍿 Современное Зарубежное Кино и Сериалы", Боевые искусства
+#EXTINF:-1 tvg-name="Боевые искусства" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-boevye-iskusstva.png", Боевые искусства
 https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
-#EXTINF:-1 tvg-name="Детективы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Детективы
+#EXTINF:-1 tvg-name="Детективы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-detektivy.png", Детективы
 https://live.antenna-tv.com/detektivy/index.m3u8
-#EXTINF:-1 tvg-name="Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Детское
+#EXTINF:-1 tvg-name="Детское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-detskoe.png", Детское
 https://live.antenna-tv.com/detskoe/index.m3u8
-#EXTINF:-1 tvg-name="Для всей семьи" group-title="🍿 Современное Зарубежное Кино и Сериалы", Для всей семьи
+#EXTINF:-1 tvg-name="Для всей семьи" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png", Для всей семьи
 https://live.antenna-tv.com/dlya-semi/index.m3u8
-#EXTINF:-1 tvg-name="Эпосы и легенды" group-title="🍿 Современное Зарубежное Кино и Сериалы", Эпосы и легенды
+#EXTINF:-1 tvg-name="Эпосы и легенды" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-eposy-i-legendy.png", Эпосы и легенды
 https://live.antenna-tv.com/epos/index.m3u8
-#EXTINF:-1 tvg-name="Сваты" group-title="🍿 Современное Зарубежное Кино и Сериалы", Сваты
+#EXTINF:-1 tvg-name="Сваты" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-svaty.png", Сваты
 https://live.antenna-tv.com/eshe-svaty/index.m3u8
-#EXTINF:-1 tvg-name="Фэнтези" group-title="🍿 Современное Зарубежное Кино и Сериалы", Фэнтези
+#EXTINF:-1 tvg-name="Фэнтези" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-fentezi.png", Фэнтези
 https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-name="История" group-title="🍿 Современное Зарубежное Кино и Сериалы", История
+#EXTINF:-1 tvg-name="История" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-istoriya.png", История
 https://live.antenna-tv.com/istoriya/index.m3u8
-#EXTINF:-1 tvg-name="Фильмы-катастрофы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Фильмы-катастрофы
+#EXTINF:-1 tvg-name="Фильмы-катастрофы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-filmy-katastrofy.png", Фильмы-катастрофы
 https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 tvg-name="Комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы", Комедии
+#EXTINF:-1 tvg-name="Комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii.png", Комедии
 https://live.antenna-tv.com/komedii/index.m3u8
-#EXTINF:-1 tvg-name="Комедийные боевики" group-title="🍿 Современное Зарубежное Кино и Сериалы", Комедийные боевики
+#EXTINF:-1 tvg-name="Комедийные боевики" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komediynye-boeviki.png", Комедийные боевики
 https://live.antenna-tv.com/komedii-boeviki/index.m3u8
-#EXTINF:-1 tvg-name="Комедии ужасов" group-title="🍿 Современное Зарубежное Кино и Сериалы", Комедии ужасов
+#EXTINF:-1 tvg-name="Комедии ужасов" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-komedii-uzhasov.png", Комедии ужасов
 https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
-#EXTINF:-1 tvg-name="Криминал" group-title="🍿 Современное Зарубежное Кино и Сериалы", Криминал
+#EXTINF:-1 tvg-name="Криминал" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kriminal.png", Криминал
 https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-name="Мафия и гангстеры" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мафия и гангстеры
+#EXTINF:-1 tvg-name="Мафия и гангстеры" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-mafiya-i-gangstery.png", Мафия и гангстеры
 https://live.antenna-tv.com/mafiya/index.m3u8
-#EXTINF:-1 tvg-name="Монстры и зомбы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Монстры и зомбы
+#EXTINF:-1 tvg-name="Монстры и зомбы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-monstry-i-zomby.png", Монстры и зомбы
 https://live.antenna-tv.com/monstry/index.m3u8
-#EXTINF:-1 tvg-name="Мультфильмы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультфильмы
+#EXTINF:-1 tvg-name="Мультфильмы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-multfilmy.png", Мультфильмы
 https://live.antenna-tv.com/multfilmy/index.m3u8
-#EXTINF:-1 tvg-name="Немецкое" group-title="🍿 Современное Зарубежное Кино и Сериалы", Немецкое
+#EXTINF:-1 tvg-name="Немецкое" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-nemetskoe.png", Немецкое
 https://live.antenna-tv.com/nemeckoe/index.m3u8
-#EXTINF:-1 tvg-name="Нуар" group-title="🍿 Современное Зарубежное Кино и Сериалы", Нуар
+#EXTINF:-1 tvg-name="Нуар" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-nuar.png", Нуар
 https://live.antenna-tv.com/noir/index.m3u8
-#EXTINF:-1 tvg-name="Новинки" group-title="🍿 Современное Зарубежное Кино и Сериалы", Новинки
+#EXTINF:-1 tvg-name="Новинки" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-novinki.png", Новинки
 https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 tvg-name="Новогоднее" group-title="🍿 Современное Зарубежное Кино и Сериалы", Новогоднее
+#EXTINF:-1 tvg-name="Новогоднее" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-novogodnee.png", Новогоднее
 https://live.antenna-tv.com/novogodnee/index.m3u8
-#EXTINF:-1 tvg-name="Ограбления" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ограбления
+#EXTINF:-1 tvg-name="Ограбления" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-ogrableniya.png", Ограбления
 https://live.antenna-tv.com/ogrableniya/index.m3u8
-#EXTINF:-1 tvg-name="Подростковое" group-title="🍿 Современное Зарубежное Кино и Сериалы", Подростковое
+#EXTINF:-1 tvg-name="Подростковое" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-podrostkovoe.png", Подростковое
 https://live.antenna-tv.com/podrostki/index.m3u8
-#EXTINF:-1 tvg-name="Приключения" group-title="🍿 Современное Зарубежное Кино и Сериалы", Приключения
+#EXTINF:-1 tvg-name="Приключения" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-priklyucheniya.png", Приключения
 https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-name="Романтические комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы", Романтические комедии
+#EXTINF:-1 tvg-name="Романтические комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-romanticheskie-komedii.png", Романтические комедии
 https://live.antenna-tv.com/romkom/index.m3u8
-#EXTINF:-1 tvg-name="Семейные комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы", Семейные комедии
+#EXTINF:-1 tvg-name="Семейные комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png", Семейные комедии
 https://live.antenna-tv.com/semeynye-komedii/index.m3u8
-#EXTINF:-1 tvg-name="Шпионское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Шпионское
+#EXTINF:-1 tvg-name="Шпионское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-shpionskoe.png", Шпионское
 https://live.antenna-tv.com/shpionskoe/index.m3u8
-#EXTINF:-1 tvg-name="Скандинавское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Скандинавское
+#EXTINF:-1 tvg-name="Скандинавское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-skandinavskoe.png", Скандинавское
 https://live.antenna-tv.com/skandinavskoe/index.m3u8
-#EXTINF:-1 tvg-name="Сказки" group-title="🍿 Современное Зарубежное Кино и Сериалы", Сказки
+#EXTINF:-1 tvg-name="Сказки" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-skazki.png", Сказки
 https://live.antenna-tv.com/skazki/index.m3u8
-#EXTINF:-1 tvg-name="Российское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Российское
+#EXTINF:-1 tvg-name="Российское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskoe.png", Российское
 https://live.antenna-tv.com/rossiyskoe/index.m3u8
-#EXTINF:-1 tvg-name="Российские комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы", Российские комедии
+#EXTINF:-1 tvg-name="Российские комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskie-komedii.png", Российские комедии
 https://live.antenna-tv.com/russkie-komedii/index.m3u8
-#EXTINF:-1 tvg-name="Великая Отечественная" group-title="🍿 Современное Зарубежное Кино и Сериалы", Великая Отечественная
+#EXTINF:-1 tvg-name="Великая Отечественная" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-velikaya-otechestvennaya.png", Великая Отечественная
 https://live.antenna-tv.com/vov/index.m3u8
-#EXTINF:-1 tvg-name="Турецкое" group-title="🍿 Современное Зарубежное Кино и Сериалы", Турецкое
+#EXTINF:-1 tvg-name="Турецкое" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-turetskoe.png", Турецкое
 https://live.antenna-tv.com/tureckoe/index.m3u8
-#EXTINF:-1 tvg-name="Корейское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Корейское
+#EXTINF:-1 tvg-name="Корейское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-koreyskoe.png", Корейское
 https://live.antenna-tv.com/koreyskoe/index.m3u8
-#EXTINF:-1 tvg-name="Азиатские ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Азиатские ужасы
+#EXTINF:-1 tvg-name="Азиатские ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-aziatskie-uzhasy.png", Азиатские ужасы
 https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
-#EXTINF:-1 tvg-name="Азиатские боевики" group-title="🍿 Современное Зарубежное Кино и Сериалы", Азиатские боевики
+#EXTINF:-1 tvg-name="Азиатские боевики" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-aziatskie-boeviki.png", Азиатские боевики
 https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
-#EXTINF:-1 tvg-name="Восточная Европа" group-title="🍿 Современное Зарубежное Кино и Сериалы", Восточная Европа
+#EXTINF:-1 tvg-name="Восточная Европа" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vostochnaya-evropa.png", Восточная Европа
 https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
-#EXTINF:-1 tvg-name="Китай и Гонконг" group-title="🍿 Современное Зарубежное Кино и Сериалы", Китай и Гонконг
+#EXTINF:-1 tvg-name="Китай и Гонконг" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kitay-i-gonkong.png", Китай и Гонконг
 https://live.antenna-tv.com/kitay/index.m3u8
-#EXTINF:-1 tvg-name="Японское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Японское
+#EXTINF:-1 tvg-name="Японское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-yaponskoe.png", Японское
 https://live.antenna-tv.com/yaponskoe/index.m3u8
-#EXTINF:-1 tvg-name="Канада и Австралия" group-title="🍿 Современное Зарубежное Кино и Сериалы", Канада и Австралия
+#EXTINF:-1 tvg-name="Канада и Австралия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kanada-i-avstraliya.png", Канада и Австралия
 https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
-#EXTINF:-1 tvg-name="Супергерои" group-title="🍿 Современное Зарубежное Кино и Сериалы", Супергерои
+#EXTINF:-1 tvg-name="Супергерои" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-supergeroi.png", Супергерои
 https://live.antenna-tv.com/supergeroi/index.m3u8
-#EXTINF:-1 tvg-name="Тюрьма и побег" group-title="🍿 Современное Зарубежное Кино и Сериалы", Тюрьма и побег
+#EXTINF:-1 tvg-name="Тюрьма и побег" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-tyurma-i-pobeg.png", Тюрьма и побег
 https://live.antenna-tv.com/tyurma/index.m3u8
-#EXTINF:-1 tvg-name="Ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ужасы
+#EXTINF:-1 tvg-name="Ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-uzhasy.png", Ужасы
 https://live.antenna-tv.com/uzhasy/index.m3u8
-#EXTINF:-1 tvg-name="Вестерны" group-title="🍿 Современное Зарубежное Кино и Сериалы", Вестерны
+#EXTINF:-1 tvg-name="Вестерны" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vesterny.png", Вестерны
 https://live.antenna-tv.com/vesterny/index.m3u8
-#EXTINF:-1 tvg-name="Военные" group-title="🍿 Современное Зарубежное Кино и Сериалы", Военные
+#EXTINF:-1 tvg-name="Военные" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-voennye.png", Военные
 https://live.antenna-tv.com/voennye/index.m3u8
-#EXTINF:-1 tvg-name="Выживание" group-title="🍿 Современное Зарубежное Кино и Сериалы", Выживание
+#EXTINF:-1 tvg-name="Выживание" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vyzhivanie.png", Выживание
 https://live.antenna-tv.com/vyzhivanie/index.m3u8
-#EXTINF:-1 tvg-name="Женское" group-title="🍿 Современное Зарубежное Кино и Сериалы", Женское
+#EXTINF:-1 tvg-name="Женское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-zhenskoe.png", Женское
 https://live.antenna-tv.com/zhenskoe/index.m3u8
-#EXTINF:-1 tvg-name="Боевики" group-title="🍿 Современное Зарубежное Кино и Сериалы", Боевики
+#EXTINF:-1 tvg-name="Боевики" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-boeviki.png", Боевики
 https://live.antenna-tv.com/boeviki/index.m3u8
-#EXTINF:-1 tvg-name="Мелодрамы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мелодрамы
+#EXTINF:-1 tvg-name="Мелодрамы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-melodramy.png", Мелодрамы
 https://live.antenna-tv.com/melodramy/index.m3u8
-#EXTINF:-1 tvg-name="Мюзиклы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мюзиклы
+#EXTINF:-1 tvg-name="Мюзиклы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-myuzikly.png", Мюзиклы
 https://live.antenna-tv.com/myuzikly/index.m3u8
-#EXTINF:-1 tvg-name="Криминальные комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы", Криминальные комедии
+#EXTINF:-1 tvg-name="Криминальные комедии" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kriminalnye-komedii.png", Криминальные комедии
 https://live.antenna-tv.com/krimkom/index.m3u8
-#EXTINF:-1 tvg-name="Мистика" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мистика
+#EXTINF:-1 tvg-name="Мистика" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-mistika.png", Мистика
 https://live.antenna-tv.com/mistika/index.m3u8
-#EXTINF:-1 tvg-name="По реальным событиям" group-title="🍿 Современное Зарубежное Кино и Сериалы", По реальным событиям
+#EXTINF:-1 tvg-name="По реальным событиям" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-po-realnym-sobytiyam.png", По реальным событиям
 https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
-#EXTINF:-1 tvg-name="Космос и будущее" group-title="🍿 Современное Зарубежное Кино и Сериалы", Космос и будущее
+#EXTINF:-1 tvg-name="Космос и будущее" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kosmos-i-budushchee.png", Космос и будущее
 https://live.antenna-tv.com/kosmos/index.m3u8
-#EXTINF:-1 tvg-name="Высокий рейтинг" group-title="🍿 Современное Зарубежное Кино и Сериалы", Высокий рейтинг
+#EXTINF:-1 tvg-name="Высокий рейтинг" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-vysokiy-reyting.png", Высокий рейтинг
 https://live.antenna-tv.com/top-rating/index.m3u8
-#EXTINF:-1 tvg-name="Психологические триллеры" group-title="🍿 Современное Зарубежное Кино и Сериалы", Психологические триллеры
+#EXTINF:-1 tvg-name="Психологические триллеры" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-psikhologicheskie-trillery.png", Психологические триллеры
 https://live.antenna-tv.com/psy-trillery/index.m3u8
-#EXTINF:-1 tvg-name="Про животных" group-title="🍿 Современное Зарубежное Кино и Сериалы", Про животных
+#EXTINF:-1 tvg-name="Про животных" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-pro-zhivotnykh.png", Про животных
 https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
-#EXTINF:-1 tvg-name="Экранизации" group-title="🍿 Современное Зарубежное Кино и Сериалы", Экранизации
+#EXTINF:-1 tvg-name="Экранизации" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-ekranizatsii.png", Экранизации
 https://live.antenna-tv.com/ekranizacii/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Боевик" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Боевик
+#EXTINF:-1 tvg-name="КАДР Боевик" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-boevik.png", КАДР Боевик
 https://live.antenna-tv.com/kadr-boevik/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Детектив" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Детектив
+#EXTINF:-1 tvg-name="КАДР Детектив" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-detektiv.png", КАДР Детектив
 https://live.antenna-tv.com/kadr-detektiv/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Хиты" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Хиты
+#EXTINF:-1 tvg-name="КАДР Хиты" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-khity.png", КАДР Хиты
 https://live.antenna-tv.com/kadr-hity/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Малыши" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Малыши
+#EXTINF:-1 tvg-name="КАДР Малыши" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-malyshi.png", КАДР Малыши
 https://live.antenna-tv.com/kadr-malyshi/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Мир" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Мир
+#EXTINF:-1 tvg-name="КАДР Мир" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-mir.png", КАДР Мир
 https://live.antenna-tv.com/kadr-mir/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Мульт" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Мульт
+#EXTINF:-1 tvg-name="КАДР Мульт" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-mult.png", КАДР Мульт
 https://live.antenna-tv.com/kadr-mult/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Наука" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Наука
+#EXTINF:-1 tvg-name="КАДР Наука" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-nauka.png", КАДР Наука
 https://live.antenna-tv.com/kadr-nauka/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Новинки" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Новинки
+#EXTINF:-1 tvg-name="КАДР Новинки" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-novinki.png", КАДР Новинки
 https://live.antenna-tv.com/kadr-novinki/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Триллер" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Триллер
+#EXTINF:-1 tvg-name="КАДР Триллер" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-triller.png", КАДР Триллер
 https://live.antenna-tv.com/kadr-triller/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Ужасы
+#EXTINF:-1 tvg-name="КАДР Ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-uzhasy.png", КАДР Ужасы
 https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Военное" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Военное
+#EXTINF:-1 tvg-name="КАДР Военное" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-voennoe.png", КАДР Военное
 https://live.antenna-tv.com/kadr-voennoe/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Кино" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Кино
+#EXTINF:-1 tvg-name="КАДР Кино" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-kino.png", КАДР Кино
 https://live.antenna-tv.com/kadr-kino/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Комедия" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Комедия
+#EXTINF:-1 tvg-name="КАДР Комедия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-komediya.png", КАДР Комедия
 https://live.antenna-tv.com/kadr-komediya/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Мелодрама" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Мелодрама
+#EXTINF:-1 tvg-name="КАДР Мелодрама" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-melodrama.png", КАДР Мелодрама
 https://live.antenna-tv.com/kadr-melodrama/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Фантастика" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Фантастика
+#EXTINF:-1 tvg-name="КАДР Фантастика" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-fantastika.png", КАДР Фантастика
 https://live.antenna-tv.com/kadr-fantastika/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Приключения" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Приключения
+#EXTINF:-1 tvg-name="КАДР Приключения" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priklyucheniya.png", КАДР Приключения
 https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Артхаус" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Артхаус
+#EXTINF:-1 tvg-name="КАДР Артхаус" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-artkhaus.png", КАДР Артхаус
 https://live.antenna-tv.com/kadr-arthaus/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Культ" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Культ
+#EXTINF:-1 tvg-name="КАДР Культ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-kult.png", КАДР Культ
 https://live.antenna-tv.com/kadr-kult/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Аниме" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Аниме
+#EXTINF:-1 tvg-name="КАДР Аниме" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-anime.png", КАДР Аниме
 https://live.antenna-tv.com/kadr-anime/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Болливуд" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Болливуд
+#EXTINF:-1 tvg-name="КАДР Болливуд" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-bollivud.png", КАДР Болливуд
 https://live.antenna-tv.com/kadr-bollivud/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Турция" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Турция
+#EXTINF:-1 tvg-name="КАДР Турция" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-turtsiya.png", КАДР Турция
 https://live.antenna-tv.com/kadr-turciya/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Семья" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Семья
+#EXTINF:-1 tvg-name="КАДР Семья" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-semya.png", КАДР Семья
 https://live.antenna-tv.com/kadr-semya/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Док" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Док
+#EXTINF:-1 tvg-name="КАДР Док" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-dok.png", КАДР Док
 https://live.antenna-tv.com/kadr-dok/index.m3u8
-#EXTINF:-1 tvg-name="КАДР История" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР История
+#EXTINF:-1 tvg-name="КАДР История" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-istoriya.png", КАДР История
 https://live.antenna-tv.com/kadr-istoriya/index.m3u8
-#EXTINF:-1 tvg-name="КАДР Природа" group-title="🍿 Современное Зарубежное Кино и Сериалы", КАДР Природа
+#EXTINF:-1 tvg-name="КАДР Природа" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-priroda.png", КАДР Природа
 https://live.antenna-tv.com/kadr-priroda/index.m3u8
-#EXTINF:-1 tvg-name="RuTube" group-title="🍿 Современное Зарубежное Кино и Сериалы", RuTube
+#EXTINF:-1 tvg-name="RuTube" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube.png", RuTube
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942
 #EXTINF:-1 tvg-name="Матч!" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png", Матч!
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=PcjbkgzSvU1di3dLLdw45Q&e=2096976208
@@ -359,233 +359,233 @@ https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=20
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog
 #EXTINF:-1 tvg-name="Ю" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ
-#EXTINF:-1 tvg-name="Анимач" group-title="🍿 Современное Зарубежное Кино и Сериалы", Анимач
+#EXTINF:-1 tvg-name="Анимач" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-animach.png", Анимач
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852
-#EXTINF:-1 tvg-name="Рик и Морти" group-title="🍿 Современное Зарубежное Кино и Сериалы", Рик и Морти
+#EXTINF:-1 tvg-name="Рик и Морти" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-rik-i-morti.png", Рик и Морти
 https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=kmXLJjh3VgpaL_M8man53A&e=2097192871
-#EXTINF:-1 tvg-name="Cartoon Network" group-title="🍿 Современное Зарубежное Кино и Сериалы", Cartoon Network
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-cartoon-network.png", Cartoon Network
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468
-#EXTINF:-1 tvg-name="Мультимейшин" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультимейшин
+#EXTINF:-1 tvg-name="Мультимейшин" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-multimeyshin.png", Мультимейшин
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=fF8kTTy4tz4TAYspwEunTA&e=2097192872
-#EXTINF:-1 tvg-name="Мультач" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультач
+#EXTINF:-1 tvg-name="Мультач" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-multach.png", Мультач
 https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=1BFfixHvZoUuC4ebgWjtzA&e=2097192872
-#EXTINF:-1 tvg-name="Мультаташечки" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мультаташечки
+#EXTINF:-1 tvg-name="Мультаташечки" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-multatashechki.png", Мультаташечки
 https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=Koa_0sl2VHILt72vXCvkbA&e=2097192873
-#EXTINF:-1 tvg-name="Солнце" group-title="🍿 Современное Зарубежное Кино и Сериалы", Солнце
+#EXTINF:-1 tvg-name="Солнце" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-solntse.png", Солнце
 https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=-Z5yYix-SPEg_gw-Szt6-Q&e=2097192874
-#EXTINF:-1 tvg-name="Ключайка" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ключайка
+#EXTINF:-1 tvg-name="Ключайка" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-klyuchayka.png", Ключайка
 https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=WWdk4KZ8pSY3wiQ3X4qrhA&e=2097192874
-#EXTINF:-1 tvg-name="Киножелезо" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киножелезо
+#EXTINF:-1 tvg-name="Киножелезо" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-kinozhelezo.png", Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=7y3_hJj-ctMQlqutKwZgDA&e=2097192833
-#EXTINF:-1 tvg-name="Кинолаффка" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кинолаффка
+#EXTINF:-1 tvg-name="Кинолаффка" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-kinolaffka.png", Кинолаффка
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=BRP1-xdKcp_An8IGzRTh4w&e=2097192833
-#EXTINF:-1 tvg-name="Кино и Жизнь" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кино и Жизнь
+#EXTINF:-1 tvg-name="Кино и Жизнь" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-kino-i-zhizn.png", Кино и Жизнь
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=SdTvLCeA4uPCEa_3CFZC0w&e=2097192834
-#EXTINF:-1 tvg-name="Твой кинотеатр" group-title="🍿 Современное Зарубежное Кино и Сериалы", Твой кинотеатр
+#EXTINF:-1 tvg-name="Твой кинотеатр" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tvoy-kinoteatr.png", Твой кинотеатр
 https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=-s-Va3Ej8ckmiU3AMvDbpQ&e=2097192843
-#EXTINF:-1 tvg-name="Fox" group-title="🍿 Современное Зарубежное Кино и Сериалы", Fox
+#EXTINF:-1 tvg-name="Fox" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fox.png", Fox
 https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=iQy_HVhLkQl0aA__26nCbg&e=2097192834
-#EXTINF:-1 tvg-name="Fox Life" group-title="🍿 Современное Зарубежное Кино и Сериалы", Fox Life
+#EXTINF:-1 tvg-name="Fox Life" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fox-life.png", Fox Life
 https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=9u6DYq11aYGcHJaQh50ftQ&e=2097192834
-#EXTINF:-1 tvg-name="Мелодрамы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мелодрамы
+#EXTINF:-1 tvg-name="Мелодрамы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-melodramy.png", Мелодрамы
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=jUGTOQmp5gh8dKvo_8cYiw&e=2097192835
-#EXTINF:-1 tvg-name="Дорамы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Дорамы
+#EXTINF:-1 tvg-name="Дорамы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-doramy.png", Дорамы
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209
-#EXTINF:-1 tvg-name="Фэнтези" group-title="🍿 Современное Зарубежное Кино и Сериалы", Фэнтези
+#EXTINF:-1 tvg-name="Фэнтези" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fentezi.png", Фэнтези
 https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ObNaen1EwL-_0h97xteiEw&e=2097192835
-#EXTINF:-1 tvg-name="Детективы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Детективы
+#EXTINF:-1 tvg-name="Детективы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-detektivy.png", Детективы
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=BGS5CKV4OuYPbYa96L75ag&e=2097192839
-#EXTINF:-1 tvg-name="Триллеры" group-title="🍿 Современное Зарубежное Кино и Сериалы", Триллеры
+#EXTINF:-1 tvg-name="Триллеры" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-trillery.png", Триллеры
 https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=ok_oVy96apx5Uw4nxoNaRg&e=2097192836
-#EXTINF:-1 tvg-name="Ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ужасы
+#EXTINF:-1 tvg-name="Ужасы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-uzhasy.png", Ужасы
 https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=ng8Jm6ShNeAwOG-DHvHlHQ&e=2097192836
-#EXTINF:-1 tvg-name="Криминальные" group-title="🍿 Современное Зарубежное Кино и Сериалы", Криминальные
+#EXTINF:-1 tvg-name="Криминальные" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-kriminalnye.png", Криминальные
 https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=ZViWslqB8ymu600ccOT-wQ&e=2097192836
-#EXTINF:-1 tvg-name="Фантастические" group-title="🍿 Современное Зарубежное Кино и Сериалы", Фантастические
+#EXTINF:-1 tvg-name="Фантастические" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fantasticheskie.png", Фантастические
 https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=AwgdWb4y1wVDpb9u701u2A&e=2097192837
-#EXTINF:-1 tvg-name="Экшн" group-title="🍿 Современное Зарубежное Кино и Сериалы", Экшн
+#EXTINF:-1 tvg-name="Экшн" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-ekshn.png", Экшн
 https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=T9j2a6h8_cNSDG5h-3oPVw&e=2097192837
-#EXTINF:-1 tvg-name="Комедийные" group-title="🍿 Современное Зарубежное Кино и Сериалы", Комедийные
+#EXTINF:-1 tvg-name="Комедийные" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-komediynye.png", Комедийные
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=CBh-ML6jsnnUAjTS-UCP7w&e=2097192837
-#EXTINF:-1 tvg-name="Драматические" group-title="🍿 Современное Зарубежное Кино и Сериалы", Драматические
+#EXTINF:-1 tvg-name="Драматические" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-dramaticheskie.png", Драматические
 https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Tvvz87JNiWE2MowBQLIf3g&e=2097192840
-#EXTINF:-1 tvg-name="Приключенческие" group-title="🍿 Современное Зарубежное Кино и Сериалы", Приключенческие
+#EXTINF:-1 tvg-name="Приключенческие" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-priklyuchencheskie.png", Приключенческие
 https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=ULPyQ2f3fpN-CGwTV8FzvQ&e=2097192838
-#EXTINF:-1 tvg-name="Документалки и шоу" group-title="🍿 Современное Зарубежное Кино и Сериалы", Документалки и шоу
+#EXTINF:-1 tvg-name="Документалки и шоу" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-dokumentalki-i-shou.png", Документалки и шоу
 https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=T_xuMk4YpDrxe5e-S4ycnw&e=2097192829
-#EXTINF:-1 tvg-name="Большая Азия" group-title="🍿 Современное Зарубежное Кино и Сериалы", Большая Азия
+#EXTINF:-1 tvg-name="Большая Азия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-bolshaya-aziya.png", Большая Азия
 https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=RmI8oVByTTxcF8I6RpTmbg&e=2097153913
-#EXTINF:-1 tvg-name="Турецкие" group-title="🍿 Современное Зарубежное Кино и Сериалы", Турецкие
+#EXTINF:-1 tvg-name="Турецкие" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-turetskie.png", Турецкие
 https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=xdPi_9pydUFWtUSM9mDXlw&e=2097192838
-#EXTINF:-1 tvg-name="Латиноамериканские" group-title="🍿 Современное Зарубежное Кино и Сериалы", Латиноамериканские
+#EXTINF:-1 tvg-name="Латиноамериканские" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-latinoamerikanskie.png", Латиноамериканские
 https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=quf7T2bOZz0kIetkcigrsg&e=2097192839
-#EXTINF:-1 tvg-name="Apple TV + Action Time" group-title="🍿 Современное Зарубежное Кино и Сериалы", Apple TV + Action Time
+#EXTINF:-1 tvg-name="Apple TV + Action Time" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-apple-tv-plus-action-time.png", Apple TV + Action Time
 https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=aEOvsa0C4EIFgm23sUcZZA&e=2097192840
-#EXTINF:-1 tvg-name="Epic Media Love" group-title="🍿 Современное Зарубежное Кино и Сериалы", Epic Media Love
+#EXTINF:-1 tvg-name="Epic Media Love" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-epic-media-love.png", Epic Media Love
 https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=4vc8fp_E_G6nxdwOQI-UuA&e=2097192840
-#EXTINF:-1 tvg-name="Epic Media Plus" group-title="🍿 Современное Зарубежное Кино и Сериалы", Epic Media Plus
+#EXTINF:-1 tvg-name="Epic Media Plus" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-epic-media-plus.png", Epic Media Plus
 https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=AOSIzgxEdWKfktz7EhQZtg&e=2097192841
-#EXTINF:-1 tvg-name="Amazon Prime Mans Club" group-title="🍿 Современное Зарубежное Кино и Сериалы", Amazon Prime Mans Club
+#EXTINF:-1 tvg-name="Amazon Prime Mans Club" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-amazon-prime-mans-club.png", Amazon Prime Mans Club
 https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=EUAHxY5TgUVa7N9t7lIb-g&e=2097192841
-#EXTINF:-1 tvg-name="Marvel" group-title="🍿 Современное Зарубежное Кино и Сериалы", Marvel
+#EXTINF:-1 tvg-name="Marvel" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-marvel.png", Marvel
 https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=Ksn6bOw861kgW75is65SvA&e=2097192842
-#EXTINF:-1 tvg-name="DC" group-title="🍿 Современное Зарубежное Кино и Сериалы", DC
+#EXTINF:-1 tvg-name="DC" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-dc.png", DC
 https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=g26g3yLf5sVz5GTC4XRn0w&e=2097192843
-#EXTINF:-1 tvg-name="Звездные войны" group-title="🍿 Современное Зарубежное Кино и Сериалы", Звездные войны
+#EXTINF:-1 tvg-name="Звездные войны" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-zvezdnye-voyny.png", Звездные войны
 https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=_pBkFIndChRbc6UFZDHSPQ&e=2097192841
-#EXTINF:-1 tvg-name="Гарри Поттер" group-title="🍿 Современное Зарубежное Кино и Сериалы", Гарри Поттер
+#EXTINF:-1 tvg-name="Гарри Поттер" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-garri-potter.png", Гарри Поттер
 https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=_752QMKXNSGAzqTdbrg8cA&e=2097192842
-#EXTINF:-1 tvg-name="Властелин колец" group-title="🍿 Современное Зарубежное Кино и Сериалы", Властелин колец
+#EXTINF:-1 tvg-name="Властелин колец" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-vlastelin-kolets.png", Властелин колец
 https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=_wi82-7sVmkPdTgg1dTPfw&e=2097192842
-#EXTINF:-1 tvg-name="Nano Нано" group-title="🍿 Современное Зарубежное Кино и Сериалы", Nano Нано
+#EXTINF:-1 tvg-name="Nano Нано" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-nano-nano.png", Nano Нано
 https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912
-#EXTINF:-1 tvg-name="Радость моя" group-title="🍿 Современное Зарубежное Кино и Сериалы", Радость моя
+#EXTINF:-1 tvg-name="Радость моя" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-radost-moya.png", Радость моя
 https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=EghdTSCn4GrKfbkuc2r8Pg&e=2097192873
-#EXTINF:-1 tvg-name="Вместе РФ" group-title="🍿 Современное Зарубежное Кино и Сериалы", Вместе РФ
+#EXTINF:-1 tvg-name="Вместе РФ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-vmeste-rf.png", Вместе РФ
 https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=r8YslAvtusCqqUr9A7abNA&e=2093347118
-#EXTINF:-1 tvg-name="Тайна" group-title="🍿 Современное Зарубежное Кино и Сериалы", Тайна
+#EXTINF:-1 tvg-name="Тайна" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tayna.png", Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490
-#EXTINF:-1 tvg-name="TLC" group-title="🍿 Современное Зарубежное Кино и Сериалы", TLC
+#EXTINF:-1 tvg-name="TLC" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tlc.png", TLC
 https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954
-#EXTINF:-1 tvg-name="360" group-title="🍿 Современное Зарубежное Кино и Сериалы", 360
+#EXTINF:-1 tvg-name="360" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-360.png", 360
 https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=umfgJRJqY7cuZ5Z1h4bw1g&e=2097192868
-#EXTINF:-1 tvg-name="Продвижение" group-title="🍿 Современное Зарубежное Кино и Сериалы", Продвижение
+#EXTINF:-1 tvg-name="Продвижение" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-prodvizhenie.png", Продвижение
 https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=ERPT-86kHvPJ8wnGeuv8Lg&e=2097192860
-#EXTINF:-1 tvg-name="Толк" group-title="🍿 Современное Зарубежное Кино и Сериалы", Толк
+#EXTINF:-1 tvg-name="Толк" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tolk.png", Толк
 https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=o_a7ZG2Efb0B0Eq_8hq80g&e=2097192862
 #EXTINF:-1 tvg-name="Discovery" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="discovery-channel" tvg-logo="https://ngrch.github.io/iptv/logos/discovery.png", Discovery
 https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=1QygSKYUXNaXlUrcDpgAsQ&e=2096673974
-#EXTINF:-1 tvg-name="Investigation Discovery" group-title="🍿 Современное Зарубежное Кино и Сериалы", Investigation Discovery
+#EXTINF:-1 tvg-name="Investigation Discovery" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-investigation-discovery.png", Investigation Discovery
 https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=s8mTdm-bXe_EPanpgFwHIA&e=2097192831
-#EXTINF:-1 tvg-name="National Geographic" group-title="🍿 Современное Зарубежное Кино и Сериалы", National Geographic
+#EXTINF:-1 tvg-name="National Geographic" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-national-geographic.png", National Geographic
 https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=0q55rUvSTH7FOflWI4pcqQ&e=2097192831
-#EXTINF:-1 tvg-name="Travel Channel" group-title="🍿 Современное Зарубежное Кино и Сериалы", Travel Channel
+#EXTINF:-1 tvg-name="Travel Channel" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-travel-channel.png", Travel Channel
 https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=mV0hdukRYCk66QY3QP9aXw&e=2097192830
-#EXTINF:-1 tvg-name="Охотник и рыболов" group-title="🍿 Современное Зарубежное Кино и Сериалы", Охотник и рыболов
+#EXTINF:-1 tvg-name="Охотник и рыболов" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-okhotnik-i-rybolov.png", Охотник и рыболов
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488
-#EXTINF:-1 tvg-name="Animal Planet" group-title="🍿 Современное Зарубежное Кино и Сериалы", Animal Planet
+#EXTINF:-1 tvg-name="Animal Planet" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-animal-planet.png", Animal Planet
 https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=aLK49m8-64FPaLjYBaLTuQ&e=2097192829
-#EXTINF:-1 tvg-name="Загородный" group-title="🍿 Современное Зарубежное Кино и Сериалы", Загородный
+#EXTINF:-1 tvg-name="Загородный" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-zagorodnyy.png", Загородный
 https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=nNi6Vi3LAzZ-WDqSK3z29g&e=2096890201
-#EXTINF:-1 tvg-name="World Fashion" group-title="🍿 Современное Зарубежное Кино и Сериалы", World Fashion
+#EXTINF:-1 tvg-name="World Fashion" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-world-fashion.png", World Fashion
 https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=TfcEB9VT07ECfJijQAE2TQ&e=2097192843
-#EXTINF:-1 tvg-name="Волейбол" group-title="🍿 Современное Зарубежное Кино и Сериалы", Волейбол
+#EXTINF:-1 tvg-name="Волейбол" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-voleybol.png", Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462
-#EXTINF:-1 tvg-name="Смайл" group-title="🍿 Современное Зарубежное Кино и Сериалы", Смайл
+#EXTINF:-1 tvg-name="Смайл" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-smayl.png", Смайл
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043
-#EXTINF:-1 tvg-name="Союзный" group-title="🍿 Современное Зарубежное Кино и Сериалы", Союзный
+#EXTINF:-1 tvg-name="Союзный" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-soyuznyy.png", Союзный
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105
-#EXTINF:-1 tvg-name="Арис 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Арис 24
+#EXTINF:-1 tvg-name="Арис 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-aris-24.png", Арис 24
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194
-#EXTINF:-1 tvg-name="Вся Уфа" group-title="🍿 Современное Зарубежное Кино и Сериалы", Вся Уфа
+#EXTINF:-1 tvg-name="Вся Уфа" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-vsya-ufa.png", Вся Уфа
 https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504
-#EXTINF:-1 tvg-name="Среда" group-title="🍿 Современное Зарубежное Кино и Сериалы", Среда
+#EXTINF:-1 tvg-name="Среда" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-sreda.png", Среда
 https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505
-#EXTINF:-1 tvg-name="Липецк 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Липецк 24
+#EXTINF:-1 tvg-name="Липецк 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-lipetsk-24.png", Липецк 24
 https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508
-#EXTINF:-1 tvg-name="Первоуральск" group-title="🍿 Современное Зарубежное Кино и Сериалы", Первоуральск
+#EXTINF:-1 tvg-name="Первоуральск" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-pervouralsk.png", Первоуральск
 https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502
-#EXTINF:-1 tvg-name="Абакан 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Абакан 24
+#EXTINF:-1 tvg-name="Абакан 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-abakan-24.png", Абакан 24
 https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508
-#EXTINF:-1 tvg-name="Омск ТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", Омск ТВ
+#EXTINF:-1 tvg-name="Омск ТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-omsk-tv.png", Омск ТВ
 https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518
-#EXTINF:-1 tvg-name="Рифей" group-title="🍿 Современное Зарубежное Кино и Сериалы", Рифей
+#EXTINF:-1 tvg-name="Рифей" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-rifey.png", Рифей
 https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=7e16kFowncLriG9eElNY7g&e=2070623512
-#EXTINF:-1 tvg-name="Барс" group-title="🍿 Современное Зарубежное Кино и Сериалы", Барс
+#EXTINF:-1 tvg-name="Барс" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-bars.png", Барс
 https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=ZrXipYUZHniVrAVSwMJWhQ&e=2070623501
-#EXTINF:-1 tvg-name="Липецкое время" group-title="🍿 Современное Зарубежное Кино и Сериалы", Липецкое время
+#EXTINF:-1 tvg-name="Липецкое время" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-lipetskoe-vremya.png", Липецкое время
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
-#EXTINF:-1 tvg-name="HHQ" group-title="🍿 Современное Зарубежное Кино и Сериалы", HHQ
+#EXTINF:-1 tvg-name="HHQ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-hhq.png", HHQ
 https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=k6sed2FVQwnGwyD76w0jfw&e=2097192844
-#EXTINF:-1 tvg-name="Буряад" group-title="🍿 Современное Зарубежное Кино и Сериалы", Буряад
+#EXTINF:-1 tvg-name="Буряад" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-buryaad.png", Буряад
 https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=JZHjLQHO5XUyMEbTo9eMqg&e=2097192844
-#EXTINF:-1 tvg-name="Сургут 1" group-title="🍿 Современное Зарубежное Кино и Сериалы", Сургут 1
+#EXTINF:-1 tvg-name="Сургут 1" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-surgut-1.png", Сургут 1
 https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=KJq4UAPUOVmKgvriXl4Yow&e=2097192846
-#EXTINF:-1 tvg-name="Сургут 86" group-title="🍿 Современное Зарубежное Кино и Сериалы", Сургут 86
+#EXTINF:-1 tvg-name="Сургут 86" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-surgut-86.png", Сургут 86
 https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=JyokDm78D06GQcrqz_4zRA&e=2097192845
-#EXTINF:-1 tvg-name="ЮУРГУ" group-title="🍿 Современное Зарубежное Кино и Сериалы", ЮУРГУ
+#EXTINF:-1 tvg-name="ЮУРГУ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-yuurgu.png", ЮУРГУ
 https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=60jSLL3FiMyPniziz_mSwQ&e=2097192846
-#EXTINF:-1 tvg-name="Югра" group-title="🍿 Современное Зарубежное Кино и Сериалы", Югра
+#EXTINF:-1 tvg-name="Югра" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-yugra.png", Югра
 https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=xzrLA7a3vyzxNvQmUUCYhg&e=2097192847
-#EXTINF:-1 tvg-name="Крым 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Крым 24
+#EXTINF:-1 tvg-name="Крым 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-krym-24.png", Крым 24
 https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=2xwALHvZxapXXO_J_be2_g&e=2097192847
-#EXTINF:-1 tvg-name="Лен ТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", Лен ТВ
+#EXTINF:-1 tvg-name="Лен ТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-len-tv.png", Лен ТВ
 https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=bL4OcyTEGgK0_T40AdfBrg&e=2097192848
-#EXTINF:-1 tvg-name="4 Екатеринбург" group-title="🍿 Современное Зарубежное Кино и Сериалы", 4 Екатеринбург
+#EXTINF:-1 tvg-name="4 Екатеринбург" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-4-ekaterinburg.png", 4 Екатеринбург
 https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848
-#EXTINF:-1 tvg-name="РГВК Дагестан" group-title="🍿 Современное Зарубежное Кино и Сериалы", РГВК Дагестан
+#EXTINF:-1 tvg-name="РГВК Дагестан" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-rgvk-dagestan.png", РГВК Дагестан
 https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=vcGIQWFGh47OndmFYas--w&e=2097192848
-#EXTINF:-1 tvg-name="41 Регион" group-title="🍿 Современное Зарубежное Кино и Сериалы", 41 Регион
+#EXTINF:-1 tvg-name="41 Регион" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-41-region.png", 41 Регион
 https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=c2yyGKxGXD8F4Aak8ZFqag&e=2097192850
-#EXTINF:-1 tvg-name="Мы" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мы
+#EXTINF:-1 tvg-name="Мы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-my.png", Мы
 https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=1P_F5KP90EdJW9Og8IEdgw&e=2097192850
-#EXTINF:-1 tvg-name="Ника" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ника
+#EXTINF:-1 tvg-name="Ника" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-nika.png", Ника
 https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=nk4RJbzpd-WY_iOpffMSXw&e=2097192851
-#EXTINF:-1 tvg-name="UTV" group-title="🍿 Современное Зарубежное Кино и Сериалы", UTV
+#EXTINF:-1 tvg-name="UTV" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-utv.png", UTV
 https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=sNVLQn9H5pMiBWGPSUUPKQ&e=2097192851
-#EXTINF:-1 tvg-name="Сангат" group-title="🍿 Современное Зарубежное Кино и Сериалы", Сангат
+#EXTINF:-1 tvg-name="Сангат" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-sangat.png", Сангат
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Jov-SkwDhZHcTs2ieF2vmw&e=2097192852
-#EXTINF:-1 tvg-name="Волга" group-title="🍿 Современное Зарубежное Кино и Сериалы", Волга
+#EXTINF:-1 tvg-name="Волга" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-volga.png", Волга
 https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=RG45Gei7gpyi4yiFbdTAVg&e=2097192852
-#EXTINF:-1 tvg-name="Волга 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Волга 24
+#EXTINF:-1 tvg-name="Волга 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-volga-24.png", Волга 24
 https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=zSmxr8hSl7PcCBVTba7Y5w&e=2097192853
-#EXTINF:-1 tvg-name="ЛТВ Люберцы" group-title="🍿 Современное Зарубежное Кино и Сериалы", ЛТВ Люберцы
+#EXTINF:-1 tvg-name="ЛТВ Люберцы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-ltv-lyubertsy.png", ЛТВ Люберцы
 https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=cY-CjwEVHcIm6bU38AMKPw&e=2097192852
-#EXTINF:-1 tvg-name="78 Санкт-Петербург" group-title="🍿 Современное Зарубежное Кино и Сериалы", 78 Санкт-Петербург
+#EXTINF:-1 tvg-name="78 Санкт-Петербург" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-78-sankt-peterburg.png", 78 Санкт-Петербург
 https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853
-#EXTINF:-1 tvg-name="Башкортостан 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Башкортостан 24
+#EXTINF:-1 tvg-name="Башкортостан 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-bashkortostan-24.png", Башкортостан 24
 https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=9D7BtOowIS8D4fXWSLfI4w&e=2097192854
-#EXTINF:-1 tvg-name="Саратов 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Саратов 24
+#EXTINF:-1 tvg-name="Саратов 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-saratov-24.png", Саратов 24
 https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=tX9WziVdJoZsMgxZPqIVMQ&e=2097192854
-#EXTINF:-1 tvg-name="Аригус" group-title="🍿 Современное Зарубежное Кино и Сериалы", Аригус
+#EXTINF:-1 tvg-name="Аригус" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-arigus.png", Аригус
 https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=tc9B8686xgu6OBxoctdxNQ&e=2097192855
-#EXTINF:-1 tvg-name="ДОН 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", ДОН 24
+#EXTINF:-1 tvg-name="ДОН 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-don-24.png", ДОН 24
 https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=ft5-zW7e925PSQeEoBJuTw&e=2097192856
-#EXTINF:-1 tvg-name="Ветта 24" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ветта 24
+#EXTINF:-1 tvg-name="Ветта 24" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-vetta-24.png", Ветта 24
 https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=5FidVo1wgPquAvP-zAbwug&e=2097192856
-#EXTINF:-1 tvg-name="Губерния 33" group-title="🍿 Современное Зарубежное Кино и Сериалы", Губерния 33
+#EXTINF:-1 tvg-name="Губерния 33" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-guberniya-33.png", Губерния 33
 https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=ASiS67uH5J5_TC5QiTGufQ&e=2097192858
-#EXTINF:-1 tvg-name="ТМК" group-title="🍿 Современное Зарубежное Кино и Сериалы", ТМК
+#EXTINF:-1 tvg-name="ТМК" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tmk.png", ТМК
 https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=dm6Nqb_P_mvy8bYeZOaa-g&e=2097192858
-#EXTINF:-1 tvg-name="Крик" group-title="🍿 Современное Зарубежное Кино и Сериалы", Крик
+#EXTINF:-1 tvg-name="Крик" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-krik.png", Крик
 https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=-7ApNNdphOb4qe6wSiXg1A&e=2097192859
-#EXTINF:-1 tvg-name="Свое Ставрополь" group-title="🍿 Современное Зарубежное Кино и Сериалы", Свое Ставрополь
+#EXTINF:-1 tvg-name="Свое Ставрополь" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-svoe-stavropol.png", Свое Ставрополь
 https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=bKt4uDI3D1C9QhS1M_rV1w&e=2097192859
-#EXTINF:-1 tvg-name="Самотлор Нижневартовск" group-title="🍿 Современное Зарубежное Кино и Сериалы", Самотлор Нижневартовск
+#EXTINF:-1 tvg-name="Самотлор Нижневартовск" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-samotlor-nizhnevartovsk.png", Самотлор Нижневартовск
 https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=BjTXYMpk35RtIPxXnEOKzA&e=2097192861
-#EXTINF:-1 tvg-name="НТС Иркутск" group-title="🍿 Современное Зарубежное Кино и Сериалы", НТС Иркутск
+#EXTINF:-1 tvg-name="НТС Иркутск" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-nts-irkutsk.png", НТС Иркутск
 https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=QgC-Vsl2hUUUzDshxopJaA&e=2097192861
-#EXTINF:-1 tvg-name="Евразия" group-title="🍿 Современное Зарубежное Кино и Сериалы", Евразия
+#EXTINF:-1 tvg-name="Евразия" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-evraziya.png", Евразия
 https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=0ELgFLJCzU3s7uPdSW2DDQ&e=2097192861
-#EXTINF:-1 tvg-name="МТВ Волгоград" group-title="🍿 Современное Зарубежное Кино и Сериалы", МТВ Волгоград
+#EXTINF:-1 tvg-name="МТВ Волгоград" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-mtv-volgograd.png", МТВ Волгоград
 https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=Ml1AD5-MJGpZ3WdjTuRUfQ&e=2097192863
-#EXTINF:-1 tvg-name="Енисей Красноярск" group-title="🍿 Современное Зарубежное Кино и Сериалы", Енисей Красноярск
+#EXTINF:-1 tvg-name="Енисей Красноярск" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-enisey-krasnoyarsk.png", Енисей Красноярск
 https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=h0GtfdabbRVz8jPAMpQOBw&e=2097192863
-#EXTINF:-1 tvg-name="БСТ Башкортостан" group-title="🍿 Современное Зарубежное Кино и Сериалы", БСТ Башкортостан
+#EXTINF:-1 tvg-name="БСТ Башкортостан" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-bst-bashkortostan.png", БСТ Башкортостан
 https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=gvH6XW_dW7Ux49dFXgZiKQ&e=2097192863
-#EXTINF:-1 tvg-name="Юрган Коми" group-title="🍿 Современное Зарубежное Кино и Сериалы", Юрган Коми
+#EXTINF:-1 tvg-name="Юрган Коми" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-yurgan-komi.png", Юрган Коми
 https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=k5ZTlYXrYvjpnlmSuv3P7A&e=2097192864
-#EXTINF:-1 tvg-name="Царьград" group-title="🍿 Современное Зарубежное Кино и Сериалы", Царьград
+#EXTINF:-1 tvg-name="Царьград" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tsargrad.png", Царьград
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=IMI9m6TrXbpAFzVtl69n1w&e=2097192864
-#EXTINF:-1 tvg-name="ТБВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", ТБВ
+#EXTINF:-1 tvg-name="ТБВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tbv.png", ТБВ
 https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=MH9G2wDk59In-MuYzFD-8A&e=2097192865
-#EXTINF:-1 tvg-name="Мир Белогорья" group-title="🍿 Современное Зарубежное Кино и Сериалы", Мир Белогорья
+#EXTINF:-1 tvg-name="Мир Белогорья" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-mir-belogorya.png", Мир Белогорья
 https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=H494GXQmCaD3ZxDYc0sBMA&e=2097192865
-#EXTINF:-1 tvg-name="Ямал" group-title="🍿 Современное Зарубежное Кино и Сериалы", Ямал
+#EXTINF:-1 tvg-name="Ямал" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-yamal.png", Ямал
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=nLi8JiM-U93nAtcqryZUnw&e=2097192866
-#EXTINF:-1 tvg-name="БТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", БТВ
+#EXTINF:-1 tvg-name="БТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-btv.png", БТВ
 https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866
-#EXTINF:-1 tvg-name="Магас" group-title="🍿 Современное Зарубежное Кино и Сериалы", Магас
+#EXTINF:-1 tvg-name="Магас" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-magas.png", Магас
 https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=4Ut8AGEdk6Ply73MW9EIew&e=2097192866
-#EXTINF:-1 tvg-name="Истоки" group-title="🍿 Современное Зарубежное Кино и Сериалы", Истоки
+#EXTINF:-1 tvg-name="Истоки" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-istoki.png", Истоки
 https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=UFcObdXgmj-_Y1_UEbQXUg&e=2097192868
-#EXTINF:-1 tvg-name="Прима" group-title="🍿 Современное Зарубежное Кино и Сериалы", Прима
+#EXTINF:-1 tvg-name="Прима" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-prima.png", Прима
 https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=eueLbmHnRoX8F-wiSzuwLQ&e=2097192869
-#EXTINF:-1 tvg-name="АСТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", АСТВ
+#EXTINF:-1 tvg-name="АСТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-astv.png", АСТВ
 https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=VgyJ5pfNjEh-FcXfZ_Mbcw&e=2097192869
-#EXTINF:-1 tvg-name="10 Новокузнецк" group-title="🍿 Современное Зарубежное Кино и Сериалы", 10 Новокузнецк
+#EXTINF:-1 tvg-name="10 Новокузнецк" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-10-novokuznetsk.png", 10 Новокузнецк
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cTa5paUkUsRWerAc78AGEA&e=2097192869
-#EXTINF:-1 tvg-name="12 Череповец" group-title="🍿 Современное Зарубежное Кино и Сериалы", 12 Череповец
+#EXTINF:-1 tvg-name="12 Череповец" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-12-cherepovets.png", 12 Череповец
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
 #EXTINF:-1 tvg-name="СТС" group-title="🎉 Развлекательные" tvg-id="sts" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png", СТС
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
@@ -649,59 +649,59 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTINF:-1 tvg-name="Ю +7" group-title="🎉 Развлекательные" tvg-id="yu-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
-#EXTINF:-1 tvg-name="Продвижение" group-title="🎉 Развлекательные", Продвижение
+#EXTINF:-1 tvg-name="Продвижение" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/prodvizhenie.png", Продвижение
 https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
-#EXTINF:-1 tvg-name="Твоё ТВ" group-title="🎉 Развлекательные", Твоё ТВ
+#EXTINF:-1 tvg-name="Твоё ТВ" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/tvoyo-tv.png", Твоё ТВ
 https://tvoetv.space/tvoetv/index.m3u8
-#EXTINF:-1 tvg-name="Твоё ТВ Юмор" group-title="🎉 Развлекательные", Твоё ТВ Юмор
+#EXTINF:-1 tvg-name="Твоё ТВ Юмор" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/tvoyo-tv-yumor.png", Твоё ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:-1 tvg-name="Теледом" group-title="🎉 Развлекательные", Теледом
+#EXTINF:-1 tvg-name="Теледом" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/teledom.png", Теледом
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1 tvg-name="Тео ТВ" group-title="🎉 Развлекательные", Тео ТВ
+#EXTINF:-1 tvg-name="Тео ТВ" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/teo-tv.png", Тео ТВ
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/playlist.m3u8
-#EXTINF:-1 tvg-name="7 TV" group-title="🎉 Развлекательные", 7 TV
+#EXTINF:-1 tvg-name="7 TV" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/7-tv.png", 7 TV
 https://v4.proofix.ru/7tv-live/index.m3u8
-#EXTINF:-1 tvg-name="Толк" group-title="🎉 Развлекательные", Толк
+#EXTINF:-1 tvg-name="Толк" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/tolk.png", Толк
 https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_TOLK/variant.m3u8
-#EXTINF:-1 tvg-name="RAZ 3" group-title="🎉 Развлекательные", RAZ 3
+#EXTINF:-1 tvg-name="RAZ 3" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/raz-3.png", RAZ 3
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Fashion" group-title="🎉 Развлекательные", Fashion
+#EXTINF:-1 tvg-name="Fashion" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/fashion.png", Fashion
 https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
-#EXTINF:-1 tvg-name="World Fashion" group-title="🎉 Развлекательные", World Fashion
+#EXTINF:-1 tvg-name="World Fashion" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/world-fashion.png", World Fashion
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
-#EXTINF:-1 tvg-name="Luxury" group-title="🎉 Развлекательные", Luxury
+#EXTINF:-1 tvg-name="Luxury" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/luxury.png", Luxury
 https://s1.tv-nano.com/Luxury_rec/video.m3u8
-#EXTINF:-1 tvg-name="31 канал | Челябинск" group-title="🎉 Развлекательные", 31 канал | Челябинск
+#EXTINF:-1 tvg-name="31 канал | Челябинск" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/31-kanal-chelyabinsk.png", 31 канал | Челябинск
 http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
-#EXTINF:-1 tvg-name="ОТВ | Челябинск" group-title="🎉 Развлекательные", ОТВ | Челябинск
+#EXTINF:-1 tvg-name="ОТВ | Челябинск" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/otv-chelyabinsk.png", ОТВ | Челябинск
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
-#EXTINF:-1 tvg-name="УРАЛ1 | Челябинск" group-title="🎉 Развлекательные", УРАЛ1 | Челябинск
+#EXTINF:-1 tvg-name="УРАЛ1 | Челябинск" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/ural1-chelyabinsk.png", УРАЛ1 | Челябинск
 http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
-#EXTINF:-1 tvg-name="ТВ-ИН | Челябинск" group-title="🎉 Развлекательные", ТВ-ИН | Челябинск
+#EXTINF:-1 tvg-name="ТВ-ИН | Челябинск" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/tv-in-chelyabinsk.png", ТВ-ИН | Челябинск
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
-#EXTINF:-1 tvg-name="Архыз 24 | Карачаево-Черкесия" group-title="🎉 Развлекательные", Архыз 24 | Карачаево-Черкесия
+#EXTINF:-1 tvg-name="Архыз 24 | Карачаево-Черкесия" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/arkhyz-24-karachaevo-cherkesiya.png", Архыз 24 | Карачаево-Черкесия
 https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
 #EXTINF:-1 tvg-name="Архыз 24 Light | Карачаево-Черкесия" group-title="🎉 Развлекательные", Архыз 24 Light | Карачаево-Черкесия
 http://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ24LITE/variant.m3u8
-#EXTINF:-1 tvg-name="Грозный | Чеченская республика" group-title="🎉 Развлекательные", Грозный | Чеченская республика
+#EXTINF:-1 tvg-name="Грозный | Чеченская республика" group-title="🎉 Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/groznyy-chechenskaya-respublika.png", Грозный | Чеченская республика
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
 #EXTINF:-1 tvg-name="Матч!" group-title="⚽ Спорт" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png", Матч!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
-#EXTINF:-1 tvg-name="Матч! Футбол 3" group-title="⚽ Спорт", Матч! Футбол 3
+#EXTINF:-1 tvg-name="Матч! Футбол 3" group-title="⚽ Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/match-football-3.png", Матч! Футбол 3
 http://185.57.68.33/110/index.m3u8
-#EXTINF:-1 tvg-name="Волейбол" group-title="⚽ Спорт", Волейбол
+#EXTINF:-1 tvg-name="Волейбол" group-title="⚽ Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/voleybol.png", Волейбол
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 tvg-name="Eurosport 1" group-title="⚽ Спорт", Eurosport 1
+#EXTINF:-1 tvg-name="Eurosport 1" group-title="⚽ Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/eurosport-1.png", Eurosport 1
 http://178.134.1.158:8081/eurosport/index.m3u8
 #EXTINF:-1 tvg-name="Спорт" group-title="⚽ Спорт", Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-name="MMA" group-title="⚽ Спорт", MMA
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 tvg-name="Мото Драйв" group-title="⚽ Спорт", Мото Драйв
+#EXTINF:-1 tvg-name="Мото Драйв" group-title="⚽ Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/moto-drayv.png", Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-name="WWE" group-title="⚽ Спорт", WWE
 https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
-#EXTINF:-1 tvg-name="Astrakhan.RU Sport | Астрахань" group-title="⚽ Спорт", Astrakhan.RU Sport | Астрахань
+#EXTINF:-1 tvg-name="Astrakhan.RU Sport | Астрахань" group-title="⚽ Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/astrakhan-ru-sport-astrakhan.png", Astrakhan.RU Sport | Астрахань
 https://streaming.astrakhan.ru/astrakhanrusporthd/index.m3u8
 #EXTINF:-1 tvg-name="Карусель" group-title="👶 Мультфильмы и Детские" tvg-id="karusel" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png", Карусель
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
@@ -731,23 +731,23 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 tvg-name="Мультфильмы" group-title="👶 Мультфильмы и Детские", Мультфильмы
 https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
-#EXTINF:-1 tvg-name="Ducktv" group-title="👶 Мультфильмы и Детские", Ducktv
+#EXTINF:-1 tvg-name="Ducktv" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/ducktv.png", Ducktv
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-name="Смайл" group-title="👶 Мультфильмы и Детские", Смайл
+#EXTINF:-1 tvg-name="Смайл" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/smayl.png", Смайл
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Шаян" group-title="👶 Мультфильмы и Детские", Шаян
+#EXTINF:-1 tvg-name="Шаян" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/shayan.png", Шаян
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 #EXTINF:-1 tvg-name="Чип и Дейл" group-title="👶 Мультфильмы и Детские", Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 tvg-name="Мультимания" group-title="👶 Мультфильмы и Детские", Мультимания
+#EXTINF:-1 tvg-name="Мультимания" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/multimaniya.png", Мультимания
 https://venera.movify.tv/Multimania_16_9/index.m3u8
 #EXTINF:-1 tvg-name="NikNik" group-title="👶 Мультфильмы и Детские", NikNik
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 #EXTINF:-1 tvg-name="Союзмультфильмы" group-title="👶 Мультфильмы и Детские", Союзмультфильмы
 http://194.26.229.213/souzmultfilm/index.m3u8
-#EXTINF:-1 tvg-name="Тооку" group-title="👶 Мультфильмы и Детские", Тооку
+#EXTINF:-1 tvg-name="Тооку" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/tooku.png", Тооку
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 tvg-name="Плюс минус 16" group-title="👶 Мультфильмы и Детские", Плюс минус 16
+#EXTINF:-1 tvg-name="Плюс минус 16" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/plyus-minus-16.png", Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
 #EXTINF:-1 tvg-name="Disney Channel Scandinavia (360p)" tvg-id="DisneyChannelScandinavia.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🇱🇻 Латвия",Disney Channel Scandinavia (360p)
 http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
@@ -784,8 +784,6 @@ http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8
 #EXTINF:-1 tvg-name="TNT(480p)" tvg-id="TNTInternational.ru@SD" tvg-logo="https://i.imgur.com/l0RGbRI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="🇱🇻 Латвия",TNT International SD (480p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
-#EXTINF:-1 tvg-name="TV Jurmala (1080p)" tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="🇱🇻 Латвия",TV Jurmala (1080p)
-https://air.star.lv/TV_Jurmala_multistream/index.m3u8
 #EXTINF:-1 tvg-name="TVNET (360p)" tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="🇱🇻 Латвия",TVNET (360p)
 https://player.tvnet.lv/stream/amlst:61659/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino Action" tvg-id="ViasatKinoAction.ua@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="🇱🇻 Латвия",Viasat Kino Action
