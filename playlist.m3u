@@ -23,6 +23,16 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 tvg-name="Киносезон" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png", Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 tvg-name="Кинохит" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:-1 tvg-name="Киноужас" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 tvg-name="Киномикс" group-title="🍿 Современное Зарубежное Кино и Сериалы", Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-name="Kinoteatr" group-title="🍿 Современное Зарубежное Кино и Сериалы", Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 tvg-name="Кино ТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-name="Арт" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/art.png", Арт
 http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 tvg-name="Star Cinema" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/star-cinema.png", Star Cinema
@@ -781,9 +791,6 @@ https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_
 http://213.91.179.28:8000/play/a0bw
 #EXTINF:-1 tvg-name="Sea TV (360p)" tvg-id="SeaTV.lv@SD" tvg-logo="https://i.imgur.com/11dzVLi.png" group-title="🇱🇻 Латвия",Sea TV (360p)
 http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8
-#EXTINF:-1 tvg-name="TNT(480p)" tvg-id="TNTInternational.ru@SD" tvg-logo="https://i.imgur.com/l0RGbRI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="🇱🇻 Латвия",TNT International SD (480p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
 #EXTINF:-1 tvg-name="TV Jurmala (1080p) [Geo-blocked]" tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="🇱🇻 Латвия",TV Jurmala (1080p) [Geo-blocked]
 http://air.star.lv/TV_Jurmala_multistream/index.m3u8
 #EXTINF:-1 tvg-name="TVNET (360p)" tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="🇱🇻 Латвия",TVNET (360p)
