@@ -39,6 +39,20 @@ http://185.23.80.23:8080/ART/index.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 #EXTINF:-1 tvg-name="TV Pro" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/tv-pro.png", TV Pro
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:-1 tvg-name="Кинеко" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кинеко
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:-1 tvg-name="Детское кино" group-title="🍿 Современное Зарубежное Кино и Сериалы", Детское кино International
+http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
+#EXTINF:-1 tvg-name="Наш кинопоказ" group-title="🍿 Современное Зарубежное Кино и Сериалы", Наш кинопоказ
+https://fr-01.smotret-televizor.sbs/live/74DrOlHo82iXjIqI.m3u8
+#EXTINF:-1 tvg-name="One" group-title="🍿 Современное Зарубежное Кино и Сериалы", One
+https://flu.oneitv.cfd/one/index.m3u8
+#EXTINF:-1 tvg-name="One +2" group-title="🍿 Современное Зарубежное Кино и Сериалы", One +2
+https://flu.oneitv.cfd/one2/index.m3u8
+#EXTINF:-1 tvg-name="One +4" group-title="🍿 Современное Зарубежное Кино и Сериалы", One +4
+https://flu.oneitv.cfd/one4/index.m3u8
+#EXTINF:-1 tvg-name="One +7" group-title="🍿 Современное Зарубежное Кино и Сериалы", One +7
+https://flu.oneitv.cfd/one7/index.m3u8
 #EXTINF:-1 tvg-name="100% Любовь" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-lyubov.png", 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
 #EXTINF:-1 tvg-name="100% Мужское" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinozal-100-procent-muzhskoe.png", 100% Мужское
@@ -99,7 +113,7 @@ https://kinowalk.hopto.org/serial4u_live
 https://kinowalk.hopto.org/alex.films_live
 #EXTINF:-1 tvg-name="Baragozz" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-baragozz.png", Baragozz
 https://kinowalk.hopto.org/baragozz_tv_live
-#EXTINF:-0 group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-lampotv.png", LampoTV
+#EXTINF:-1 tvg-name="LampoTV" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-lampotv.png", LampoTV
 https://kinowalk.hopto.org/lampotv_live
 #EXTINF:-1 tvg-name="Video Channel" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinowalk-video-channel.png", Video Channel
 https://kinowalk.hopto.org/video_channel_live
@@ -357,6 +371,8 @@ https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=ym
 https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=bLMjAsexovTKYEgEEssu5Q&e=2097192857
 #EXTINF:-1 tvg-name="ТНТ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="tnt" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png", ТНТ
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024
+#EXTINF:-1 tvg-name="МузТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", МузТВ
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=7gQ80EDlmsgXiiGgJ1sUSg&e=2097192877
 #EXTINF:-1 tvg-name="ТНТ4" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="tnt4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png", ТНТ4
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480
 #EXTINF:-1 tvg-name="М24 Москва" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-id="moskva-24" tvg-logo="https://ngrch.github.io/iptv/logos/m24.png", М24 Москва
@@ -393,9 +409,9 @@ https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=BR
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=SdTvLCeA4uPCEa_3CFZC0w&e=2097192834
 #EXTINF:-1 tvg-name="Твой кинотеатр" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-tvoy-kinoteatr.png", Твой кинотеатр
 https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=-s-Va3Ej8ckmiU3AMvDbpQ&e=2097192843
-#EXTINF:-1 tvg-name="Fox" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fox.png", Fox
+#EXTINF:-1 tvg-name="FX Fox" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fox.png", FX Fox
 https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=iQy_HVhLkQl0aA__26nCbg&e=2097192834
-#EXTINF:-1 tvg-name="Fox Life" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fox-life.png", Fox Life
+#EXTINF:-1 tvg-name="FX Fox Life" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-fox-life.png", FX Fox Life
 https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=9u6DYq11aYGcHJaQh50ftQ&e=2097192834
 #EXTINF:-1 tvg-name="Мелодрамы" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-melodramy.png", Мелодрамы
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=jUGTOQmp5gh8dKvo_8cYiw&e=2097192835
@@ -597,6 +613,62 @@ https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=Vg
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cTa5paUkUsRWerAc78AGEA&e=2097192869
 #EXTINF:-1 tvg-name="12 Череповец" group-title="🍿 Современное Зарубежное Кино и Сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-12-cherepovets.png", 12 Череповец
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
+#EXTINF:-1 tvg-name="ТНТ" group-title="🍿 Современное Зарубежное Кино и Сериалы", ТНТ
+https://cdn.rostelekom-cdn.sbs/live/JXTZJBcwFk5nPgn1.m3u8
+#EXTINF:-1 tvg-name="ТНТ Int." group-title="🍿 Современное Зарубежное Кино и Сериалы", ТНТ Int.
+https://cdn.rostelekom-cdn.sbs/live/841Fzvodb3DffZZ-.m3u8
+#EXTINF:-1 tvg-name="МузТВ" group-title="🍿 Современное Зарубежное Кино и Сериалы", МузТВ
+https://cdn.rostelekom-cdn.sbs/live/AM7j1GIFww8qpVpq.m3u8
+#EXTINF:-1 tvg-name="Amedia Hit" group-title="🍿 Современное Зарубежное Кино и Сериалы", Amedia Hit
+https://cdn.rostelekom-cdn.sbs/live/BoiTLpHwll-Qpfat.m3u8
+#EXTINF:-1 tvg-name="FX Fox" group-title="🍿 Современное Зарубежное Кино и Сериалы", FX Fox
+https://cdn.rostelekom-cdn.sbs/live/BXCaLAmtfxYisuO4.m3u8
+#EXTINF:-1 tvg-name="Shot" group-title="🍿 Современное Зарубежное Кино и Сериалы", Shot
+https://cdn.rostelekom-cdn.sbs/live/EGKh6uzLxU_a9R22.m3u8
+#EXTINF:-1 tvg-name="Блокбастер" group-title="🍿 Современное Зарубежное Кино и Сериалы", Блокбастер
+https://cdn.rostelekom-cdn.sbs/live/EXf8df8Ays2quV44.m3u8
+#EXTINF:-1 tvg-name="Индия" group-title="🍿 Современное Зарубежное Кино и Сериалы", Индия
+https://cdn.rostelekom-cdn.sbs/live/rLHeBq1GJuWriv-I.m3u8
+#EXTINF:-1 tvg-name="Кинокомедия" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кинокомедия
+https://cdn.rostelekom-cdn.sbs/live/yuFUI3o367ntasYu.m3u8
+#EXTINF:-1 tvg-name="Остросюжетное" group-title="🍿 Современное Зарубежное Кино и Сериалы", Остросюжетное
+https://cdn.rostelekom-cdn.sbs/live/Uqs0VMNbBF9Lustw.m3u8
+#EXTINF:-1 tvg-name="Премиальное" group-title="🍿 Современное Зарубежное Кино и Сериалы", Премиальное
+https://cdn.rostelekom-cdn.sbs/live/uAxr1aJ8BUhRi1yt.m3u8
+#EXTINF:-1 tvg-name="Хит" group-title="🍿 Современное Зарубежное Кино и Сериалы", Хит
+https://cdn.rostelekom-cdn.sbs/live/LYA0VNZSTJ5kPNbY.m3u8
+#EXTINF:-1 tvg-name="Шокирующее" group-title="🍿 Современное Зарубежное Кино и Сериалы", Шокирующее
+https://cdn.rostelekom-cdn.sbs/live/xFIkHiO8SMRnPXMd.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon" group-title="🍿 Современное Зарубежное Кино и Сериалы", Nickelodeon
+https://cdn.rostelekom-cdn.sbs/live/Qj5YznGVtqopcj-m.m3u8
+#EXTINF:-1 tvg-name="В гостях у сказки" group-title="🍿 Современное Зарубежное Кино и Сериалы", В гостях у сказки
+https://cdn.rostelekom-cdn.sbs/live/mWtu_6o0L9w-UDBR.m3u8
+#EXTINF:-1 tvg-name="Карусель" group-title="🍿 Современное Зарубежное Кино и Сериалы", Карусель
+https://cdn.rostelekom-cdn.sbs/live/PD1PY3eqhMmRX1Kr.m3u8
+#EXTINF:-1 tvg-name="СуперГерои" group-title="🍿 Современное Зарубежное Кино и Сериалы", СуперГерои
+https://cdn.rostelekom-cdn.sbs/live/oM8s87kVhrg8xAdp.m3u8
+#EXTINF:-1 tvg-name="Анекдот" group-title="🍿 Современное Зарубежное Кино и Сериалы", Анекдот
+https://cdn.rostelekom-cdn.sbs/live/Tm7Gq2yV9TKU25v8.m3u8
+#EXTINF:-1 tvg-name="Глазами туриста" group-title="🍿 Современное Зарубежное Кино и Сериалы", Глазами туриста
+https://cdn.rostelekom-cdn.sbs/live/Brupr2ezVoGl8cO1.m3u8
+#EXTINF:-1 tvg-name="Театр" group-title="🍿 Современное Зарубежное Кино и Сериалы", Театр
+https://cdn.rostelekom-cdn.sbs/live/e0SrDjakVqv1ML2N.m3u8
+#EXTINF:-1 tvg-name="Живая планета" group-title="🍿 Современное Зарубежное Кино и Сериалы", Живая планета
+https://cdn.rostelekom-cdn.sbs/live/AUROCpTCTMOh-DeR.m3u8
+#EXTINF:-1 tvg-name="HGTV" group-title="🍿 Современное Зарубежное Кино и Сериалы", HGTV
+https://cdn.rostelekom-cdn.sbs/live/Hgjth2PMK3AbQ0K5.m3u8
+#EXTINF:-1 tvg-name="Дикая охота" group-title="🍿 Современное Зарубежное Кино и Сериалы", Дикая охота
+https://cdn.rostelekom-cdn.sbs/live/cKCGeNdrEJHa-XtU.m3u8
+#EXTINF:-1 tvg-name="Еда" group-title="🍿 Современное Зарубежное Кино и Сериалы", Еда
+https://cdn.rostelekom-cdn.sbs/live/Tn54QbM8aRPSHg7l.m3u8
+#EXTINF:-1 tvg-name="Загородный" group-title="🍿 Современное Зарубежное Кино и Сериалы", Загородный
+https://cdn.rostelekom-cdn.sbs/live/EnqjobTDoUod9VFb.m3u8
+#EXTINF:-1 tvg-name="Кухня" group-title="🍿 Современное Зарубежное Кино и Сериалы", Кухня
+https://cdn.rostelekom-cdn.sbs/live/i9rzikRXtw-9PuBL.m3u8
+#EXTINF:-1 tvg-name="Охотник и рыболов" group-title="🍿 Современное Зарубежное Кино и Сериалы", Охотник и рыболов
+https://cdn.rostelekom-cdn.sbs/live/eRHIBEVOAUbHUL8-.m3u8
+#EXTINF:-1 tvg-name="Матч! Планета" group-title="🍿 Современное Зарубежное Кино и Сериалы", Матч! Планета
+https://cdn.rostelekom-cdn.sbs/live/s6r3h91ErGjI6qKh.m3u8
 #EXTINF:-1 tvg-name="СТС" group-title="🎉 Развлекательные" tvg-id="sts" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png", СТС
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 #EXTINF:-1 tvg-name="СТС +2" group-title="🎉 Развлекательные" tvg-id="sts-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png", СТС +2
@@ -739,10 +811,14 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 tvg-name="Мультфильмы" group-title="👶 Мультфильмы и Детские", Мультфильмы
 https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
+#EXTINF:-1 tvg-name="Мульт" group-title="👶 Мультфильмы и Детские", Мульт
+http://timeshift.arpinet.am/420/index.m3u8
 #EXTINF:-1 tvg-name="Ducktv" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/ducktv.png", Ducktv
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="Смайл" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/smayl.png", Смайл
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Мамонтенок" group-title="👶 Мультфильмы и Детские", Мамонтенок
+https://venera.movify.tv/MamontRu/index.m3u8
 #EXTINF:-1 tvg-name="Шаян" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/shayan.png", Шаян
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 #EXTINF:-1 tvg-name="Чип и Дейл" group-title="👶 Мультфильмы и Детские", Чип и Дейл
@@ -751,6 +827,8 @@ http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 https://venera.movify.tv/Multimania_16_9/index.m3u8
 #EXTINF:-1 tvg-name="NikNik" group-title="👶 Мультфильмы и Детские", NikNik
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
+#EXTINF:-1 tvg-name="Sumiko" group-title="👶 Мультфильмы и Детские", Sumiko
+https://hls-stream.tvigle.ru/sumiko/lvl0/index.m3u8
 #EXTINF:-1 tvg-name="Союзмультфильмы" group-title="👶 Мультфильмы и Детские", Союзмультфильмы
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 tvg-name="Тооку" group-title="👶 Мультфильмы и Детские" tvg-logo="https://ngrch.github.io/iptv/logos/tooku.png", Тооку
@@ -785,8 +863,6 @@ https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_
 #EXTINF:-1 tvg-name="RTG int." tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="🇱🇻 Латвия",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 tvg-name="Sea TV (360p)" tvg-id="SeaTV.lv@SD" tvg-logo="https://i.imgur.com/11dzVLi.png" group-title="🇱🇻 Латвия",Sea TV (360p)
-http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8
 #EXTINF:-1 tvg-name="TV Jurmala (1080p) [Geo-blocked]" tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="🇱🇻 Латвия",TV Jurmala (1080p) [Geo-blocked]
 http://air.star.lv/TV_Jurmala_multistream/index.m3u8
 #EXTINF:-1 tvg-name="TVNET (360p)" tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="🇱🇻 Латвия",TVNET (360p)
